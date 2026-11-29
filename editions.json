@@ -1,6 +1,88 @@
 {
-  "updated": "2026-11-28",
+  "updated": "2026-11-29",
   "editions": [
+    {
+      "date": "2026-11-29",
+      "label": "29 Nov",
+      "title": "Explorer buys the €800M Discovery tourism fund — 40+ hotels and resorts change hands",
+      "summary": "A consortium of Portuguese banks has agreed to sell the Discovery Portugal Real Estate Fund — a portfolio of more than 40 tourism assets — to private-equity house Explorer Investments, in a deal reported at around €800 million. The portfolio spans hotels, golf and resort developments, including Six Senses Douro Valley, Praia Verde and Eden Resort. Sellers include Millennium BCP, Caixa Geral de Depósitos, Novobanco and Montepio, finally exiting positions inherited from the last crisis; the deal still needs competition clearance. It is the clearest sign yet that institutional capital is rotating hard into Portuguese hospitality. The same week, Fortitude Capital unveiled a 202MW AI data-centre campus in Sines, and Brussels flagged Portuguese housing as the EU's most overvalued. Net: the smart money is buying operating income — hotels, resorts and digital infrastructure — while the housing market draws warnings, not bidders.",
+      "hook": "The banks are cashing out of Portuguese tourism — and Explorer is buying the lot.",
+      "sections": [
+        {
+          "label": "🤝 Deals & transactions",
+          "items": [
+            {
+              "headline": "Banks sell the €800M Discovery tourism fund to Explorer",
+              "url": "https://www.essential-business.pt/2026/11/27/banks-agree-e800-million-discovery-tourism-assets-deal/",
+              "summary": "A bank consortium has agreed to sell the Discovery Portugal Real Estate Fund — 40-plus hotels, golf and resort assets including Six Senses Douro Valley and Eden Resort — to Explorer Investments, in a transaction reported at around €800 million and now awaiting competition clearance.",
+              "why": "One buyer is absorbing a decade's worth of bank-held tourism exposure in a single move — a marker for how aggressively institutional capital now prices Portuguese hospitality, and a reset point for resort and hotel yields.",
+              "source": "Essential Business / Jornal Económico · 27 Nov"
+            }
+          ]
+        },
+        {
+          "label": "🏗 Developments & projects",
+          "items": [
+            {
+              "headline": "Fortitude Capital plans a 202MW AI data-centre campus in Sines",
+              "url": "https://www.datacenterdynamics.com/en/news/fortitude-capital-plans-a-202-mw-ai-campus-in-sines/",
+              "summary": "Portuguese firm Fortitude Capital is developing \"Hermes\", a greenfield 202MW campus for AI and high-performance computing in the Sines industrial zone (ZILS) — taking a slot freed up after Iberdrola dropped a green-ammonia project on the site. It sits alongside Start Campus's up-to-1.2GW development, cementing Sines as Portugal's data-centre cluster.",
+              "why": "Digital infrastructure is now the biggest single driver of industrial land demand in Portugal — power, connectivity and permitting are the scarce inputs that reprice well-located sites far above traditional logistics.",
+              "source": "DataCenterDynamics · 26 Nov"
+            }
+          ]
+        },
+        {
+          "label": "📐 Architecture & design",
+          "items": [
+            {
+              "headline": "A Douro winery wins global Architectural Design of the Year",
+              "url": "https://archinect.com/news/bustler/11224/portugal-winery-and-toronto-house-restoration-among-winners-at-built-design-awards-2026",
+              "summary": "Quinta de Adorigo, a terraced winery in Tabuaço designed by Atelier Sérgio Rebelo to run winemaking by gravity down the slope, was named Architectural Design of the Year at the Built Design Awards 2026, chosen from more than 800 submissions worldwide.",
+              "why": "Wine tourism keeps turning Douro estates into trophy, revenue-generating architecture — a reminder that design-led agritourism is one of Portugal's most defensible niches for patient, experience-driven capital.",
+              "source": "Bustler / Built Design Awards · 27 Nov"
+            }
+          ]
+        },
+        {
+          "label": "📈 Market & macro",
+          "items": [
+            {
+              "headline": "Brussels flags Portuguese housing as the EU's most overvalued",
+              "url": "https://www.idealista.pt/news/imobiliario/habitacao/2026/11/26/79216-casas-caras-em-portugal-precos-sobrevalorizados-em-35-estima-bruxelas",
+              "summary": "The European Commission's autumn assessment again singles out Portugal for stretched house prices — its models put values among the most overvalued in the EU, on the order of 35% above fundamentals — while warning that mortgage credit is accelerating again.",
+              "why": "An official overvaluation flag shapes the rate and macroprudential backdrop lenders and regulators work from — underwrite residential to income and replacement cost, not to another leg of price growth.",
+              "source": "idealista · 24–26 Nov"
+            },
+            {
+              "headline": "Buyer demand is concentrating where homes cost under €300k",
+              "url": "https://www.idealista.pt/news/imobiliario/habitacao/2026/11/26/79097-comprar-casa-procura-volta-se-para-concelhos-abaixo-de-300-mil-euros",
+              "summary": "With affordability stretched, idealista data show house-hunting demand increasingly clustering in municipalities where asking prices sit below €300,000, as buyers priced out of Lisbon and Porto push into cheaper concelhos.",
+              "why": "The volume is migrating to the mid-market and the periphery — for developers, the deliverable buyers can actually finance is sub-€300k product, not more prime stock.",
+              "source": "idealista · 26 Nov"
+            }
+          ]
+        }
+      ],
+      "readForFund": [
+        {
+          "lead": "Buy income, not stories.",
+          "text": "The €800M Discovery sale shows exit liquidity exists for hospitality at scale — operating cash flow, not land banking, is what large capital will pay up for."
+        },
+        {
+          "lead": "Sines is the new industrial trade.",
+          "text": "Data-centre demand is repricing power-rich, well-connected land — the edge is securing grid capacity and permits before the asset exists."
+        },
+        {
+          "lead": "Underwrite to the warning.",
+          "text": "With Brussels calling Portuguese homes the EU's most overvalued, residential models should assume flat-to-soft prices and lean on rent and yield."
+        },
+        {
+          "lead": "Follow the affordable buyer.",
+          "text": "Demand is concentrating below €300k — product priced to what mortgages allow will clear; prime relies on a shrinking, mostly foreign pool."
+        }
+      ]
+    },
     {
       "date": "2026-11-28",
       "label": "28 Nov",
@@ -967,121 +1049,6 @@
         {
           "lead": "Iberia is one market now.",
           "text": "Savills folding Portugal and Spain under a single CEO mirrors how cross-border investors already allocate — expect sharper competition for the same Lisbon assets."
-        }
-      ]
-    },
-    {
-      "date": "2026-11-19",
-      "label": "19 Nov",
-      "title": "Portugal moves to funnel Golden Visa fund cash into local companies — €1.9bn, 24 funds in scope",
-      "summary": "Portugal's governing PSD–CDS-PP coalition wants to rewire the Golden Visa's fund route. A budget amendment dated 13 November would require at least 70% of a qualifying €500,000 fund stake to flow as capital or quasi-equity into companies based in Portugal — not into shares bought on the secondary market, where the cash goes to the seller. ECO reports the change would touch 24 open-ended funds managing about €1.9 billion, nearly €1bn of it in listed Portuguese equities. A new €250,000 route for social-care and integration facilities is added, and the science-research minimum is halved to €250,000. The rules are not law yet — they need parliament — and would apply to new applications from 1 May 2027. Net: the state is trying to turn residency capital from a share-trading loophole into real financing for Portuguese business.",
-      "hook": "Lisbon rewrites the Golden Visa — this time the money has to build companies",
-      "sections": [
-        {
-          "label": "📈 Market & macro",
-          "items": [
-            {
-              "headline": "Commercial property investment tops €1.9bn with a quarter still to run",
-              "url": "https://www.theportugalnews.com/news/2026-11-12/portugal-commercial-property-investment-reaches-19-billion/1115343",
-              "summary": "Savills counts €1.9bn of commercial real estate invested in the first nine months of 2026 (CBRE says €2bn), up 3–6% on a year earlier, with Q3 alone at €659m — up 38% on Q2. International buyers took 72% of the volume, up from 62%.",
-              "why": "CBRE now expects the year to clear €3bn, which would make 2026 one of the strongest on record — a green light for the cross-border capital still weighing Portugal.",
-              "source": "The Portugal News · 12 Nov"
-            },
-            {
-              "headline": "Buying a home is 7.9% dearer than a year ago, at €3,228/m²",
-              "url": "https://dinheirovivo.dn.pt/imobiliario/comprar-casa-em-portugal-ficou-79-mais-caro-face-a-setembro-do-ano-passado",
-              "summary": "idealista's index has asking prices up 7.9% year-on-year, though the quarterly rise was a modest 0.5%. Lisbon leads at €6,256/m² and Porto sits at €4,346; the Centro region posted the sharpest annual jump, 13.3%.",
-              "why": "Price growth is cooling at the margin but still outrunning wages, keeping the affordability squeeze — and the political pressure behind rental reform — firmly in place.",
-              "source": "Dinheiro Vivo · 1 Oct"
-            }
-          ]
-        },
-        {
-          "label": "🤝 Deals & transactions",
-          "items": [
-            {
-              "headline": "Hotels and logistics drive the deal flow as offices and retail cool",
-              "url": "https://www.theportugalnews.com/news/2026-11-12/portugal-commercial-property-investment-reaches-19-billion/1115343",
-              "summary": "Hotels led the nine-month tables with €588m (+51%), 31% of all volume, while industrial and logistics surged 68% to €248m. Offices (−17%), retail (−18%) and living (−58%) all fell. Across 75 deals, the average ticket was €24.9m — a tilt toward smaller, more frequent transactions.",
-              "why": "The rotation into hospitality and sheds, and away from offices and student housing, signals where underwriting still clears — and where repricing isn't finished.",
-              "source": "Savills / The Portugal News · 12 Nov"
-            }
-          ]
-        },
-        {
-          "label": "🏗 Developments & projects",
-          "items": [
-            {
-              "headline": "A new office-led work hub takes shape in Porto's eastern zone",
-              "url": "https://www.idealista.pt/news/imobiliario/escritorios/2026/11/05/78719-abre-se-um-novo-capitulo-para-os-escritorios-na-zona-oriental-do-porto",
-              "summary": "idealista reports a new workspace pole preparing to rise in the eastern part of Porto, opening what it calls a fresh chapter for the city's office market.",
-              "why": "Porto's modern office pipeline is thin, so a credible new cluster east of the centre could reset rents and anchor occupier demand away from the saturated core.",
-              "source": "idealista · 5 Nov"
-            },
-            {
-              "headline": "A signature building in the heart of Lisbon begins a new era",
-              "url": "https://www.idealista.pt/news/imobiliario/construcao/2026/11/09/78727-edificio-residencial-no-coracao-de-lisboa-comeca-uma-nova-era",
-              "summary": "An architect-designed landmark in central Lisbon is being reborn as a residential address, idealista reports — the latest in a run of heritage conversions across the capital's core.",
-              "why": "Central-Lisbon reconversions keep feeding a scarce prime-residential pipeline, where limited supply and foreign demand sustain the highest €/m² in the country.",
-              "source": "idealista · 9 Nov"
-            }
-          ]
-        },
-        {
-          "label": "📐 Architecture & design",
-          "items": [
-            {
-              "headline": "A house in the Douro wins a Silver distinction in Madrid",
-              "url": "https://www.idealista.pt/news/imobiliario/construcao/2026/11/09/78797-casa-no-douro-arquitetura-nacional-recebe-distincao-silver-em-madrid",
-              "summary": "A Portuguese home in the Douro valley has been honoured with a Silver award at an international architecture prize in Madrid, idealista reports — fresh recognition for national residential design abroad.",
-              "why": "Design awards burnish \"Portugal-built\" as a brand, feeding the premium that architect-led schemes command with international buyers.",
-              "source": "idealista · 9 Nov"
-            },
-            {
-              "headline": "An Azores house is distinguished at Technal's architecture awards",
-              "url": "https://www.idealista.pt/news/imobiliario/habitacao/2026/11/01/78598-casa-acoriana-distinguida-no-palmares-architecture-aluminium-technal",
-              "summary": "A house in the Azores has been recognised in the Palmarès Architecture Aluminium Technal, idealista reports, putting island residential architecture on an international stage.",
-              "why": "The islands rarely feature in design coverage; a win there nudges investor and buyer attention toward Portugal's less-trafficked, higher-yield geographies.",
-              "source": "idealista · 1 Nov"
-            }
-          ]
-        },
-        {
-          "label": "⚖ Rules & regulation",
-          "items": [
-            {
-              "headline": "PSD–CDS-PP move to reroute Golden Visa fund cash into Portuguese firms",
-              "url": "https://www.theportugalnews.com/news/2026-11-17/portugal-proposes-new-golden-visa-restrictions/1117580",
-              "summary": "A 2027 budget amendment would force at least 70% of a qualifying €500,000 fund stake into capital financing of Portugal-based companies, add a €250,000 social-infrastructure route, and halve the research minimum to €250,000. It still needs parliament and would start 1 May 2027.",
-              "why": "If passed, it reshapes the biggest driver of discretionary fund inflows — favouring vehicles that genuinely finance Portuguese businesses over those parking cash in listed shares.",
-              "source": "The Portugal News · 17 Nov"
-            },
-            {
-              "headline": "Landlords can lift rents up to 2.56% in 2027",
-              "url": "https://www.cuatrecasas.com/pt/latam/imobiliario/art/coeficiente-atualizacao-anual-rendas-2027",
-              "summary": "INE has set the 2027 annual rent-update coefficient at 1.0256 — a 2.56% ceiling, up from 2.24% this year — published in the Diário da República on 1 October. Landlords must give 30 days' written notice and may update only once a year.",
-              "why": "A slightly higher cap gives landlords modest real-terms relief after years of sub-inflation indexing, marginally improving the maths on held residential stock.",
-              "source": "Cuatrecasas · 1 Oct"
-            }
-          ]
-        }
-      ],
-      "readForFund": [
-        {
-          "lead": "Residency capital is being repriced.",
-          "text": "The Golden Visa rewrite pushes fund money toward real company financing — an edge for managers who can show genuine Portuguese deployment, not secondary-market shares."
-        },
-        {
-          "lead": "The cycle isn't slowing.",
-          "text": "At €2bn in nine months and a €3bn year in sight, Portugal keeps clearing international capital even as pricing holds — discovery is easy; underwriting is where deals are won."
-        },
-        {
-          "lead": "Follow the rotation.",
-          "text": "Hotels and logistics are taking share while offices, retail and student housing reprice — the opportunity set is moving, and so should the pipeline."
-        },
-        {
-          "lead": "Scarcity still rules the core.",
-          "text": "Central-Lisbon conversions and award-winning design keep feeding a thin prime pipeline where supply, not demand, is the binding constraint."
         }
       ]
     }
