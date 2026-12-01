@@ -1,6 +1,83 @@
 {
-  "updated": "2026-11-30",
+  "updated": "2026-12-01",
   "editions": [
+    {
+      "date": "2026-12-01",
+      "label": "1 Dec",
+      "title": "Portugal's resident ultra-rich jumped 50% in five years — to 2,187, each owning ~4 homes",
+      "summary": "The number of ultra-high-net-worth individuals living in Portugal has climbed roughly 50% in five years — from 1,462 in 2021 to 2,187 in 2026 — per a new Quintela + Penalva | Knight Frank study. Each now holds an average of 3.8 homes, up from 2.9 a decade ago, and increasingly wants a portfolio spread across geographies rather than one residence. Lisbon ranks as Europe's most-wanted capital for relocating millionaires, ahead of London and Madrid. But prime growth is cooling: Lisbon prime rose just 2.7% in 2025, with Knight Frank forecasting +4.5% for 2026. Demand is tilting toward privacy, nature and wellness — pushing prime beyond Lisbon to Comporta (€16,000/m²) and Melides. Net: the top-end buyer pool is deepening and globalising, even as prime price growth normalises to mid-single digits.",
+      "hook": "Portugal now has 2,187 resident ultra-rich — and they're buying in bulk.",
+      "sections": [
+        {
+          "label": "📈 Market & macro",
+          "items": [
+            {
+              "headline": "Portugal's resident ultra-rich jumped ~50% in five years",
+              "url": "https://jornaleconomico.sapo.pt/noticias/imobiliario-de-luxo-numero-de-ultra-ricos-em-portugal-aumentou-50-nos-ultimos-cinco-anos/",
+              "summary": "Quintela + Penalva | Knight Frank's new study counts 2,187 individuals worth over $30M living in Portugal in 2026, up from 1,462 in 2021, each holding ~3.8 homes — and names Lisbon Europe's preferred capital for relocating millionaires.",
+              "why": "A deeper, more global top-end means prime demand keeps absorbing even as Lisbon price growth cools to a forecast ~4.5%.",
+              "source": "Jornal Económico · 30 Nov"
+            },
+            {
+              "headline": "Portugal's housing market is flashing contradictory signals",
+              "url": "https://www.idealista.pt/news/imobiliario/habitacao/2026/12/01/79244-mercado-habitacional-da-sinais-contraditorios-em-2026",
+              "summary": "The country is licensing fewer building works even as more housing moves into preparation, idealista reports — a mixed read on where 2026 supply is really heading.",
+              "why": "A thinner near-term completion pipeline against a building medium-term one keeps scarcity priced into values.",
+              "source": "idealista · 1 Dec"
+            }
+          ]
+        },
+        {
+          "label": "⚖ Rules & regulation",
+          "items": [
+            {
+              "headline": "Architecture union attacks the rental-law overhaul",
+              "url": "https://jornaleconomico.sapo.pt/noticias/habitacao-sindicato-da-arquitetura-defende-mais-oferta-publica-e-combate-a-especulacao/",
+              "summary": "Sintarq warns the Government's proposed Lei das Rendas revision eases evictions and liberalises increases while cutting public housing, citing a 2020–2025 gap: new-lease rents +60%, sale prices +74%, wages +29%.",
+              "why": "Stakeholder pushback on a contested reform signals political friction around rental policy — a regulatory downside to model into residential.",
+              "source": "Jornal Económico / Lusa · 27 Nov"
+            }
+          ]
+        },
+        {
+          "label": "📐 Architecture & design",
+          "items": [
+            {
+              "headline": "\"Architects are the doctors of landscape and wellbeing\"",
+              "url": "https://www.idealista.pt/news/imobiliario/construcao/2026/11/30/78849-nos-arquitetos-somos-os-medicos-da-paisagem-e-do-bem-estar",
+              "summary": "In an idealista interview, an architect makes the case for health-led design — putting wellbeing and landscape at the centre of how Portugal builds, not at the edges.",
+              "why": "Wellness is turning into a pricing lever at the top of the market — design that sells health increasingly commands a premium.",
+              "source": "idealista · 30 Nov"
+            },
+            {
+              "headline": "Luxury interiors: where demand doesn't stop at the surface",
+              "url": "https://www.idealista.pt/news/imobiliario/habitacao/2026/11/30/79157-construir-e-renovar-interiores-de-luxo-um-mercado-onde-a-exigencia-nao-se-esgota-na",
+              "summary": "idealista looks at Portugal's high-end interior construction and renovation market, where buyers now expect technical quality and craftsmanship — not aesthetics alone.",
+              "why": "Fit-out quality is increasingly where prime value is won or lost — a cost line to underwrite, not an afterthought.",
+              "source": "idealista · 30 Nov"
+            }
+          ]
+        }
+      ],
+      "readForFund": [
+        {
+          "lead": "Depth beats momentum.",
+          "text": "A 50% larger resident ultra-rich base sustains prime demand even as growth cools to ~4% — underwrite to absorption, not appreciation."
+        },
+        {
+          "lead": "Sell the portfolio, not the house.",
+          "text": "Buyers hold ~3.8 homes and want optionality across geographies — multi-asset, service-led product travels further than a single trophy."
+        },
+        {
+          "lead": "Wellness and low density are the margin.",
+          "text": "Capital is tilting to privacy and nature — Comporta and Melides pricing shows where the premium now sits."
+        },
+        {
+          "lead": "Price in policy risk.",
+          "text": "A contested rental-law overhaul and loud union pushback mean regulatory downside belongs in every residential model."
+        }
+      ]
+    },
     {
       "date": "2026-11-30",
       "label": "30 Nov",
@@ -922,121 +999,6 @@
         {
           "lead": "Pre-sales still cover delivery.",
           "text": "61% reserved in Porto and sold-out Lisbon phases show new-build demand remains ahead of completions."
-        }
-      ]
-    },
-    {
-      "date": "2026-11-21",
-      "label": "21 Nov",
-      "title": "Campo Novo opens at Alvalade: Norfin & Sonae Sierra switch on 10,300 m² of Lisbon retail",
-      "summary": "Campo Novo opened its commercial floor at Campo Grande this week, putting 10,300 m² of retail beside the Alvalade stadium. Norfin promoted the scheme and Sonae Sierra runs the retail; King Street owns most of it. The anchor is Pingo Doce's 500th store, alongside Parfois, Douglas, Wells and a deep food hall. Above the shops sit 135 apartments and 9,500 m² of offices — a live-work-shop block, not just a mall. It lands in a market still running hot: commercial investment reached €1.9bn in the first nine months, and asking prices hit a record €3,249/m². Net: capital keeps finding Portugal, and the sharpest risk-adjusted entry is increasingly built, leased and mixed-use — not raw land.",
-      "hook": "Lisbon's newest mixed-use quarter switches on its retail floor.",
-      "sections": [
-        {
-          "label": "🤝 Deals & transactions",
-          "items": [
-            {
-              "headline": "Estarreja retail park sells to a family office for ~€3M",
-              "url": "https://www.ovarnews.pt/retail-park-de-estarreja-vendido-por-cerca-de-tres-milhoes-de-euros/",
-              "summary": "The 2014-built park on a ~7,500 m² plot, fully let to five tenants, went to an unnamed Portuguese family office with Havos Real Estate advising. Short lease tails leave room to reprice rents over two to three years.",
-              "why": "Family offices are becoming the marginal buyer in Portuguese secondary retail — Havos counts ~250 of them, doubling by 2030, setting the floor on small-lot pricing.",
-              "source": "OvarNews · 20 Nov"
-            },
-            {
-              "headline": "A private island in the Ria de Aveiro sells at auction for €450k",
-              "url": "https://www.idealista.pt/news/imobiliario/habitacao/2026/11/20/79077-ilha-privada-na-ria-de-aveiro-vendida-em-leilao-por-450-mil-euros",
-              "summary": "A privately held island in the Aveiro lagoon changed hands under the hammer — a reminder that Portugal's trophy and curiosity assets still clear, even in niche formats.",
-              "why": "Auctions remain a thin but real channel for off-market and distressed Portuguese land; price discovery here hints at appetite for scarce, scenic holdings.",
-              "source": "idealista · 20 Nov"
-            }
-          ]
-        },
-        {
-          "label": "🏗 Developments & projects",
-          "items": [
-            {
-              "headline": "Campo Novo opens its retail floor at Campo Grande",
-              "url": "https://jornaleconomico.sapo.pt/noticias/norfin-e-sonae-sierra-inauguram-area-comercial-do-campo-novo-em-lisboa/",
-              "summary": "Norfin and Sonae Sierra inaugurated ~10,300 m² of retail in the King Street-owned mixed-use block by the Alvalade stadium — 135 flats, 9,500 m² of offices and a tenant list led by Pingo Doce's 500th store, Parfois, Douglas and a seven-strong food hall.",
-              "why": "A fully-let, institution-owned mixed-use scheme opening into a tight Lisbon market is exactly the stabilised product foreign capital is paying up for.",
-              "source": "Jornal Económico · 19 Nov"
-            },
-            {
-              "headline": "Antas Atrium breaks ground on a €50M third phase in Porto",
-              "url": "https://jornaleconomico.sapo.pt/noticias/antas-atrium-avanca-com-terceira-fase-do-investimento-de-50-milhoes-e-ja-tem-61-das-casas-reservadas/",
-              "summary": "The OODA-designed Porto scheme — billed as the city's largest live residential operation — adds 136 apartments (T0–T3, €199,500–€647,000), already 61% reserved, for 2028 delivery. Phase two is over 95% sold.",
-              "why": "Pre-sale velocity at these prices shows Porto's mid-to-upper residential demand is still deep enough to forward-fund new supply.",
-              "source": "Jornal Económico · 20 Nov"
-            },
-            {
-              "headline": "Vizta commits €40M to an 84-unit scheme in Lisbon's Areeiro",
-              "url": "https://jornaleconomico.sapo.pt/noticias/vizta-investe-40-milhoes-de-euros-em-novo-projeto-residencial-no-areeiro-em-lisboa/",
-              "summary": "Developer Vizta enlarged its ARY project from 64 to 84 apartments (T0–T4), targeting A/A+ energy pre-certification, by AQA Arquitetos Associados.",
-              "why": "Densifying an already-approved Lisbon scheme is the low-risk way to add units — more product without new planning risk.",
-              "source": "Jornal Económico · 19 Nov"
-            }
-          ]
-        },
-        {
-          "label": "👥 People & moves",
-          "items": [
-            {
-              "headline": "Savills names Alejandro Campoy CEO of Iberia from January 2027",
-              "url": "https://executivedigest.sapo.pt/savills-nomeia-alejandro-campoy-novo-ceo-para-portugal-e-espanha-a-partir-de-2027/",
-              "summary": "Campoy, currently managing director, steps up to lead the combined Portugal-plus-Spain business as Jaime Pascual-Sanchiz moves to CEO of Savills Continental Europe and Iberia executive chairman.",
-              "why": "One of the big three advisers doubling down on a single Iberian command signals how tightly Portugal and Spain are now run as one investment market.",
-              "source": "Executive Digest · 10 Nov"
-            }
-          ]
-        },
-        {
-          "label": "⚖ Rules & regulation",
-          "items": [
-            {
-              "headline": "The 2026 housing-tax package is the backdrop to every new scheme",
-              "url": "https://diariodarepublica.pt/dr/home",
-              "summary": "Decreto-Lei 97/2026 cut construction VAT to 6% for moderate-price housing, set a 10% autonomous IRS rate on residential rents, and created the RSAA affordable-rent exemption and 25-year CIA investment contracts. Figures should be confirmed against the official Diário da República text.",
-              "why": "The incentives tilt hard toward build-to-rent, but the clawbacks — five-year holds, a 7.5% non-resident IMT rate — punish loose structuring, so the tax edge is real only if the vehicle is built for it.",
-              "source": "Diário da República / trade analysis · in force 2026"
-            }
-          ]
-        },
-        {
-          "label": "📈 Market & macro",
-          "items": [
-            {
-              "headline": "Commercial investment hits €1.9bn in nine months, led by hotels",
-              "url": "https://www.theportugalnews.com/news/2026-11-12/portugal-commercial-property-investment-reaches-19-billion/1115343",
-              "summary": "Savills puts Jan–Sep volume at €1.9bn (up 3%), with hotels at €588m, industrial/logistics up 68% and international buyers now 72% of the market. CBRE counts €2bn and forecasts over €3bn for the full year; student housing was the soft spot.",
-              "why": "With prime yields near 5.6% against ~4% on 10-year Portuguese government debt, the spread is thin — sector selection, not beta, is where returns are made now.",
-              "source": "The Portugal News / Savills · 12 Nov"
-            },
-            {
-              "headline": "Asking prices hit a record €3,249/m², up 7.5% in a year",
-              "url": "https://executivedigest.sapo.pt/comprar-casa-em-portugal-nunca-foi-tao-caro-precos-atingem-novo-maximo-historico-e-sobem-75-num-ano/",
-              "summary": "idealista's index shows October asking prices at a national high, with Lisbon at €6,248/m² and interior districts like Vila Real up more than 20%. These are asking, not transaction, prices — even as sales volumes are expected to soften 5–7% this year.",
-              "why": "Record prices with cooling volumes is a late-cycle tell — income and yield, not further appreciation, should carry any new thesis.",
-              "source": "idealista / Executive Digest · Nov"
-            }
-          ]
-        }
-      ],
-      "readForFund": [
-        {
-          "lead": "Underwriting beats discovery.",
-          "text": "This week's volume is in built, leased assets — Campo Novo, Estarreja, Antas — so the edge is pricing income, not sourcing dirt."
-        },
-        {
-          "lead": "Family offices set the floor.",
-          "text": "~250 in Portugal and doubling by 2030, they are now the marginal buyer on small secondary lots like the €3M Estarreja park."
-        },
-        {
-          "lead": "The tax tailwind rewards build-to-rent.",
-          "text": "DL 97/2026's 6% VAT and 10% rental rate are real, but only for vehicles structured to survive the five-year holds and non-resident IMT."
-        },
-        {
-          "lead": "Mind the price-volume split.",
-          "text": "A record €3,249/m² alongside falling sales is classic late cycle; lead with yield, not appreciation."
         }
       ]
     }
