@@ -1,6 +1,76 @@
 {
-  "updated": "2026-12-01",
+  "updated": "2026-12-02",
   "editions": [
+    {
+      "date": "2026-12-02",
+      "label": "2 Dec",
+      "title": "Room00 takes 175 Ribeira keys as Carris exits Portugal in €10M deal",
+      "summary": "Spanish group Room00 has taken over two Carris Hoteles properties on Porto's Ribeira — the 159-room Hotel Carris Porto Ribeira and the 16-unit Arc Carris Apartments — in a roughly €10 million operating deal. The agreement, signed 28 October through a joint venture with Dorsa, hands Room00 175 keys and 403 beds steps from the Praça da Ribeira and the Luís I bridge. Carris Hoteles exits its last Portuguese asset, while Room00 expects revenue and EBITDA to climb about 50% after repositioning under its \"by Room00\" brand. The group now runs six establishments in Porto and eight across Portugal, with more Ribeira openings on its roadmap. Beneath the deal, the capital backdrop stayed firm: foreign direct investment hit €5.4 billion through September, roughly €1 billion of it into real estate, even as Lisbon asking prices set another record. Net: operators — not just owners — are consolidating Portuguese hospitality, and the smart money is still buying the management layer.",
+      "hook": "Carris exits Portugal; Room00 takes 175 Ribeira keys and bets on a 50% uplift.",
+      "sections": [
+        {
+          "label": "🤝 Deals & transactions",
+          "items": [
+            {
+              "headline": "Room00 takes over two Carris hotels on Porto's Ribeira for €10M",
+              "url": "https://www.hosteltur.com/180340_room00-amplia-su-cartera-en-portugal-con-una-operacion-de-10-millones-de-euros.html",
+              "summary": "Room00 Group assumes operation of the 159-room Hotel Carris Porto Ribeira and the 16-unit Arc Carris Apartments — 175 keys, 403 beds — under a €10M contract via a JV with Dorsa, with GRC Investment Managers advising. Carris Hoteles exits its last Portuguese property; Room00 targets a ~50% revenue and EBITDA uplift and runs eight sites in Portugal.",
+              "why": "Hospitality is institutionalising through operators, not just bricks — own or partner the management layer to capture the repositioning upside.",
+              "source": "Hosteltur / Iberian Property · 1 Dec"
+            }
+          ]
+        },
+        {
+          "label": "📈 Market & macro",
+          "items": [
+            {
+              "headline": "Foreign investment climbs to €5.4bn — and €1bn lands in real estate",
+              "url": "https://www.noticiasaominuto.com/economia/3092422/investimento-direto-estrangeiro-em-portugal-cresce-17-no-3-trimestre",
+              "summary": "Foreign direct investment into Portugal reached €5.4bn in the first nine months of 2026, up from €4.6bn a year earlier (about +17%), per Banco de Portugal data reported by Lusa. Roughly €1 billion of that flowed into real estate.",
+              "why": "Cross-border capital remains the price-setter — underwrite to international buyers' cost of capital, not domestic yields.",
+              "source": "Notícias ao Minuto / Lusa · 30 Nov"
+            },
+            {
+              "headline": "Asking prices jump 6.8% in November to a new all-time high",
+              "url": "https://www.idealista.pt/news/imobiliario/habitacao/2026/12/02/79282-comprar-casa-preco-cresce-6-8-em-novembro-e-atinge-novo-maximo",
+              "summary": "Prices on homes listed for sale rose 6.8% year-on-year in November, idealista's latest index shows, setting a fresh record for the series. The residential market is holding its upward trend into year-end despite affordability strain.",
+              "why": "Another record print says demand still clears above asking — model residential flat-to-firm, not a correction.",
+              "source": "idealista · 2 Dec"
+            }
+          ]
+        },
+        {
+          "label": "⚖ Rules & regulation",
+          "items": [
+            {
+              "headline": "Lisbon's 2027 budget tilts €167M toward housing and urbanism",
+              "url": "https://www.idealista.pt/news/imobiliario/habitacao/2026/12/01/79287-lisboa-orcamento-municipal-de-2027-abre-espaco-para-mais-habitacao",
+              "summary": "Lisbon's €1,463M municipal budget for 2027 earmarks around €167M for housing and urban planning, a reinforcement the city frames as freeing up space for more homes, supported rents and lower local taxes.",
+              "why": "Municipal money entering the supply gap is where public-private entry points open — track land releases and rent-supported schemes.",
+              "source": "idealista · 1 Dec"
+            }
+          ]
+        }
+      ],
+      "readForFund": [
+        {
+          "lead": "Back the operator, not just the asset.",
+          "text": "Room00's management takeover shows hospitality is consolidating through platforms — own or partner the operating layer to capture the repositioning uplift."
+        },
+        {
+          "lead": "Foreign capital is still the market.",
+          "text": "€5.4bn of FDI with €1bn into real estate means pricing power stays with international buyers — underwrite to their cost of capital."
+        },
+        {
+          "lead": "Residential hasn't broken.",
+          "text": "Another record asking-price print says demand still clears above list — model flat-to-firm, keep income at the centre of the case."
+        },
+        {
+          "lead": "Local policy is a supply lever.",
+          "text": "Lisbon's €167M housing tilt signals municipal money entering the gap — watch for PPP and land-release entry points."
+        }
+      ]
+    },
     {
       "date": "2026-12-01",
       "label": "1 Dec",
@@ -903,102 +973,6 @@
         {
           "lead": "Logistics keeps compounding quietly.",
           "text": "Up 68% YoY; Montijo, Sines and Matosinhos are the corridors to watch as the least crowded trade."
-        }
-      ]
-    },
-    {
-      "date": "2026-11-22",
-      "label": "22 Nov",
-      "title": "Portugal CRE investment nears €2bn in 9 months — hotels lead, 2026 on track for record €3bn",
-      "summary": "Commercial real-estate investment reached roughly €2bn in the first nine months of 2026, up 3–7% on last year and enough for CBRE to forecast a record year above €3bn. Hotels are the engine, pulling in around €590m — some 27–31% of all capital, already past the full-year totals for 2024 and 2025. The money is overwhelmingly foreign: about 72% of volume, led by Spain, the UK, France and the US, with institutions and funds the main buyers. Yet housing is cooling in parallel — Lisbon price growth has halved to 6.2%, transactions are down 12.9%, and new-build licensing has collapsed 44%. The split screen is the story: deep institutional appetite for income assets against thinning liquidity and supply on the residential side. Net: capital is abundant and selective — the scarce commodity is shovel-ready product.",
-      "hook": "Capital keeps flooding into Portuguese bricks — and it is chasing hotels.",
-      "sections": [
-        {
-          "label": "🤝 Deals & transactions",
-          "items": [
-            {
-              "headline": "Private island in the Ria de Aveiro sells at auction for €450,000",
-              "url": "https://www.idealista.pt/news/imobiliario/habitacao/2026/11/20/79077-ilha-privada-na-ria-de-aveiro-vendida-em-leilao-por-450-mil-euros",
-              "summary": "A privately held island in the Aveiro lagoon changed hands under the hammer for €450k — a reminder that Portugal's trophy and niche assets are still clearing through the auction channel, not just brokered sales.",
-              "why": "Auctions remain a live price-discovery venue for land and unusual assets where comparables are thin — useful signal for anyone underwriting scarcity plays.",
-              "source": "idealista · 20 Nov"
-            }
-          ]
-        },
-        {
-          "label": "🏗 Developments & projects",
-          "items": [
-            {
-              "headline": "Campo Novo opens 10,300 m² of retail beside the Alvalade stadium",
-              "url": "https://www.diarioimobiliario.pt/Campo-Novo-inaugura-area-comercial-em-Lisboa-com-lojas-restauracao-e-servicos",
-              "summary": "Norfin's mixed-use Campo Novo at Campo Grande switched on its commercial floor — around 10,300 m² anchored by Pingo Doce, with Honest Greens, Parfois, Douglas and Brasserie de l'Entrecôte among the operators. King Street is majority owner; Sonae Sierra runs the retail. The scheme also carries 135 apartments and 9,500+ m² of offices.",
-              "why": "A completed mixed-use block delivering retail, offices and homes at once is exactly the income-plus-residential template institutional buyers are paying up for right now.",
-              "source": "Diário Imobiliário · 19 Nov"
-            },
-            {
-              "headline": "Vizta commits €40m to 84-home ARY project in Lisbon's Areeiro",
-              "url": "https://jornaleconomico.sapo.pt/noticias/vizta-investe-40-milhoes-de-euros-em-novo-projeto-residencial-no-areeiro-em-lisboa/",
-              "summary": "Vizta is investing about €40m in ARY, a central-Lisbon residential scheme of 84 apartments (T0–T4, up from an original 64), A/A+ pre-certified with solar PV, EV-charging and a resident gym. It joins a Lisbon pipeline that includes Nola, Jardins (460 units) and the sold-out Turquesa.",
-              "why": "Densifying a central plot from 64 to 84 units shows developers chasing yield through unit count and energy spec as land and build costs squeeze margins.",
-              "source": "Jornal Económico · 19 Nov"
-            },
-            {
-              "headline": "Antas Atrium launches €50m Phase 3 in Porto, already 61% reserved",
-              "url": "https://jornaleconomico.sapo.pt/noticias/antas-atrium-avanca-com-terceira-fase-do-investimento-de-50-milhoes-e-ja-tem-61-das-casas-reservadas/",
-              "summary": "Porto's largest residential operation under way added a €50m third phase — 136 OODA-designed apartments (T0–T3, €199,500 to €647,000) on Alameda das Antas, 61% reserved before completion in 2028. Phase 2 is already 95%+ sold.",
-              "why": "61% pre-reservation on a brand-new phase confirms Porto's new-build demand is still well ahead of delivery — strong cover for phased developers.",
-              "source": "Jornal Económico · 20 Nov"
-            }
-          ]
-        },
-        {
-          "label": "👥 People & moves",
-          "items": [
-            {
-              "headline": "Marta Costa takes over as director-general of Fomento Fundos",
-              "url": "https://www.diarioviseu.pt/2026/11/13/viseense-marta-costa-e-a-nova-diretora-geral-da-fomento-fundos/",
-              "summary": "Marta Costa was named director-general of Fomento Fundos, the fund-management arm of state development bank Banco Português de Fomento, which runs its real-estate and co-investment vehicles.",
-              "why": "The state fund manager is an active LP and co-investor in Portuguese housing and development — who leads it shapes where public-backed capital flows.",
-              "source": "Diário de Viseu · 13 Nov"
-            }
-          ]
-        },
-        {
-          "label": "📈 Market & macro",
-          "items": [
-            {
-              "headline": "Commercial investment nears €2bn in nine months; hotels take 31%",
-              "url": "https://www.theportugalnews.com/news/2026-11-12/portugal-commercial-property-investment-reaches-19-billion/1115343",
-              "summary": "Savills puts nine-month CRE investment at €1.9bn (+3%), CBRE at €2bn (+6%) with a >€3bn full-year forecast. Hotels led at €588m (31%), foreign capital hit 72%, and prime yields held near 5.6% against ~4% on 10-year Portuguese bonds. Industrial/logistics jumped 68%; offices and living softened.",
-              "why": "A 160bp spread over govvies plus record foreign flows says institutional buyers still see Portugal as cheap, liquid income — the bid under values isn't going away.",
-              "source": "The Portugal News / Savills · 12 Nov"
-            },
-            {
-              "headline": "Lisbon house-price growth halves to 6.2% as licensing collapses",
-              "url": "https://jornaleconomico.sapo.pt/noticias/preco-das-casas-desacelera-para-62-em-lisboa-no-terceiro-trimestre/",
-              "summary": "Lisbon prices rose 6.2% in Q3, down from 18.2% a year earlier, with the index essentially flat (+0.1%) for two straight quarters at €5,963/m². Transactions fell 12.9% over nine months, and new-build licensing dropped 44% to near-decade lows, per Confidencial Imobiliário.",
-              "why": "Flat prices plus a collapsing pipeline is a classic supply squeeze — it caps near-term capital growth but underpins pricing power for anyone who can actually deliver stock.",
-              "source": "Jornal Económico / Confidencial Imobiliário · 18 Nov"
-            }
-          ]
-        }
-      ],
-      "readForFund": [
-        {
-          "lead": "Income beats hope.",
-          "text": "The capital arriving is core and core-plus chasing hotels and logistics — stabilised cash flow, not speculative upside."
-        },
-        {
-          "lead": "Supply is the scarce asset.",
-          "text": "A 44% licensing drop means shovel-ready, consented product is where the real edge sits — originate it, don't bid for it."
-        },
-        {
-          "lead": "Foreign capital sets the clearing price.",
-          "text": "With 72% of volume offshore, local, relationship-sourced deals are the way to buy below the international bid."
-        },
-        {
-          "lead": "Pre-sales still cover delivery.",
-          "text": "61% reserved in Porto and sold-out Lisbon phases show new-build demand remains ahead of completions."
         }
       ]
     }
