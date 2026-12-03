@@ -1,6 +1,121 @@
 {
-  "updated": "2026-12-02",
+  "updated": "2026-12-03",
   "editions": [
+    {
+      "date": "2026-12-03",
+      "label": "3 Dec",
+      "title": "Davidson Kempner JV breaks ground on €300M Benavente logistics park",
+      "summary": "A Davidson Kempner–ECS–Magna joint venture has broken ground on the €300M Benavente Prime Hub, a 380,000 m² logistics-and-industrial park that confirms where institutional money is flowing. Logistics investment is up 68% year-to-date — the fastest-growing commercial segment. On the residential side, asking prices jumped 6.8% in November to a fresh all-time high, even as sales volumes cool. Capital keeps finding Portugal: crowdfunding platform wecity has channelled €35M into local projects and now calls the country a growth pillar. Developers are moving too — 45 townhouses breaking ground near Porto, 24 villa plots readied at the Marina de Albufeira. And the new housing tax regime is now phasing in, reshaping how rental income is taxed. Net: money is committing to Portuguese bricks — logistics and hospitality lead, housing stays red-hot, and the tax rules underneath are shifting.",
+      "hook": "Institutional capital is pouring concrete — logistics leads where Portugal builds next.",
+      "sections": [
+        {
+          "label": "🤝 Deals & transactions",
+          "items": [
+            {
+              "headline": "wecity channels €35M into Portuguese real estate, names Portugal a growth pillar",
+              "url": "https://www.idealista.pt/news/financas/investimentos/2026/12/02/79302-portugal-entra-nas-contas-de-crescimento-da-wecity-com-35-milhoes",
+              "summary": "The Iberian collaborative-financing platform has now funnelled roughly €35M into Portuguese projects and says the country is central to its next growth phase, after passing €250M financed across Iberia.",
+              "why": "Alternative capital is widening the funding stack for mid-size Portuguese developers — a cheaper, faster source of mezzanine and equity than the banks.",
+              "source": "idealista · 2 Dec"
+            },
+            {
+              "headline": "The deals defining 2026: shoppings, a Lisbon hotel stake and a data centre",
+              "url": "https://www.forbespt.com/worx-estima-que-investimento-em-imobiliario-comercial-fique-entre-26-e-275-mil-milhoes-de-euros-este-ano/",
+              "summary": "The year's marquee trades, per Worx: Arrábida + Gaia shoppings sold by Sonae Sierra for €180M; a 72% stake in the Corinthia Lisboa to Orion Capital for ~€150M; and the Covilhã data centre bought from Altice by Asterion for €120M.",
+              "why": "Retail, hospitality and alternatives (not offices) are setting the tape — the reprice is in operational, income-producing assets.",
+              "source": "Forbes Portugal / Worx · 3 Nov"
+            }
+          ]
+        },
+        {
+          "label": "🏗 Developments & projects",
+          "items": [
+            {
+              "headline": "Davidson Kempner JV breaks ground on €300M Benavente Prime Hub",
+              "url": "https://www.idealista.pt/news/imobiliario/construcao/2026/12/02/79315-lancada-a-primeira-pedra-do-megaempreendimento-logistico-em-benavente",
+              "summary": "Construction is under way on a 380,000 m² logistics-and-industrial park led by Davidson Kempner, ECS Capital and Magna; the 100,000 m² first phase targets BREEAM Excellent and completion in Q4 2027, with full build-out by 2030.",
+              "why": "The A1/A6/A10 corridor near Lisbon is becoming Portugal's prime logistics node — institutional-grade stock that re-rates land values across the Lezíria.",
+              "source": "idealista · 2 Dec"
+            },
+            {
+              "headline": "Vale Pisão goes from drawing board to build near Porto",
+              "url": "https://www.idealista.pt/news/imobiliario/construcao/2026/12/02/79273-vale-pisao-passa-do-projeto-a-obra-com-investimento-de-25-milhoes",
+              "summary": "Developer From has started the first phase of Vale Pisão in Greater Porto — 45 townhouses backed by a €25M investment, pitched as a new, greener way of living on the city's edge.",
+              "why": "Suburban townhouse product aimed at families is where Porto absorption is strongest — a readable model for mid-market developers.",
+              "source": "idealista · 2 Dec"
+            },
+            {
+              "headline": "Marina de Albufeira readies 24 villa plots for construction",
+              "url": "https://www.idealista.pt/news/imobiliario/construcao/2026/12/02/79266-ha-um-novo-capitulo-residencial-pronto-a-nascer-na-marina-de-albufeira",
+              "summary": "Margem Cosmopolita has completed €2M+ of infrastructure on 30,000 m² beside the marina; buyers can build a single villa (180–250 m²) or assemble the full 24-unit scheme, all under the Albufeira PDM.",
+              "why": "Serviced, consented plots in the Algarve let investors skip the slowest, riskiest stage — licensing — and go straight to vertical build.",
+              "source": "idealista / Postal · 27 Nov"
+            }
+          ]
+        },
+        {
+          "label": "📈 Market & macro",
+          "items": [
+            {
+              "headline": "Asking prices rise 6.8% in November to a new record high",
+              "url": "https://www.idealista.pt/news/imobiliario/habitacao/2026/12/02/79282-comprar-casa-preco-cresce-6-8-em-novembro-e-atinge-novo-maximo",
+              "summary": "The idealista price index hit a fresh all-time peak in November, up 6.8% year on year, even as transaction volumes have started to cool — demand keeps outrunning a short supply of stock.",
+              "why": "Prices and volumes diverging is the classic late-cycle signal — the durable edge is delivering new supply, not bidding on existing stock.",
+              "source": "idealista · 2 Dec"
+            },
+            {
+              "headline": "Worx sees commercial investment closing 2026 at €2.6–2.75bn",
+              "url": "https://www.forbespt.com/worx-estima-que-investimento-em-imobiliario-comercial-fique-entre-26-e-275-mil-milhoes-de-euros-este-ano/",
+              "summary": "Worx's year-end outlook puts 2026 commercial volume at €2.6–2.75bn (flat to −5% YoY) despite a strong €2.1bn in the first nine months (+11%); foreign capital was ~68% of the total, led by the UK, France and Spain.",
+              "why": "Portugal's commercial pricing is set abroad — cross-border appetite is both the tailwind and the risk if global rates turn.",
+              "source": "Forbes Portugal / Worx · 3 Nov"
+            }
+          ]
+        },
+        {
+          "label": "⚖ Rules & regulation",
+          "items": [
+            {
+              "headline": "The new housing tax regime (DL 97/2026) is now phasing in",
+              "url": "https://spacelovers.pt/decreto-lei-97-2026-habitacao/",
+              "summary": "The package brings a 10% flat tax on residential rental income, 6% VAT on moderate-price construction and rehab, an IMT rework with a 7.5% rate for non-residents, and two new accessible-rent vehicles — CIA and RSAA — live since September.",
+              "why": "The after-tax maths on build-to-rent has changed — the 10% rate and capital-gains reinvestment relief can make long-let development pencil where it didn't before.",
+              "source": "Diploma analysis · DL 97/2026"
+            }
+          ]
+        },
+        {
+          "label": "📐 Architecture & design",
+          "items": [
+            {
+              "headline": "Lisbon Triennale puts 16 projects to work on rethinking housing",
+              "url": "https://www.idealista.pt/news/imobiliario/habitacao/2026/11/10/78817-trienal-de-lisboa-mostra-16-projetos-para-repensar-a-habitacao",
+              "summary": "The Trienal de Lisboa is showcasing 16 proposals that reimagine how Portugal houses people — density, typology and affordability — a design-led read on where residential product is heading.",
+              "why": "The ideas that win competitions today shape the planning and product expectations developers will meet in three years.",
+              "source": "idealista · 10 Nov"
+            }
+          ]
+        }
+      ],
+      "readForFund": [
+        {
+          "lead": "Underwrite logistics.",
+          "text": "Institutional JVs are breaking ground at scale and the segment is up 68% YTD — that is where yield-seeking capital is concentrating."
+        },
+        {
+          "lead": "Housing is two-speed.",
+          "text": "Prices set records (+6.8%) while sales cool — the bind is supply, which rewards developers who can actually deliver stock."
+        },
+        {
+          "lead": "Re-model the tax.",
+          "text": "The 10% flat rate on rents and the CIA/RSAA regimes change build-to-rent economics — run them before committing capital."
+        },
+        {
+          "lead": "Foreign capital is the market.",
+          "text": "~68% of commercial volume is cross-border — Portugal's pricing, and its exits, are set abroad."
+        }
+      ]
+    },
     {
       "date": "2026-12-02",
       "label": "2 Dec",
@@ -870,109 +985,6 @@
         {
           "lead": "The map is moving.",
           "text": "Foreign money is discovering the North's industrial base and the Setúbal peninsula — the entry-yield frontier is no longer just Lisbon and the Algarve."
-        }
-      ]
-    },
-    {
-      "date": "2026-11-23",
-      "label": "23 Nov",
-      "title": "Hotels drive €1.9bn into Portuguese property as the new-home pipeline craters 44%",
-      "summary": "Portugal's commercial property market drew €1.9 billion in the first nine months of 2026, with hotels alone taking €588m — up 51% on the year — per Savills. Logistics is compounding too, up 68%. But the engine of new housing is stalling: Lisbon saw just 1,790 dwellings enter licensing through September, a 44% drop on 2025's pace. Price growth in the capital has cooled to 6.2%, yet five years of compounding mean rents are still up 76%. The gap between eager capital and shrinking supply is widening. Net: the binding constraint on Portuguese real estate is no longer money — it's shovels in the ground.",
-      "hook": "Capital keeps pouring in. The new-home pipeline is draining away.",
-      "sections": [
-        {
-          "label": "🏗 Developments & projects",
-          "items": [
-            {
-              "headline": "Campo Novo opens its doors by Alvalade",
-              "url": "https://www.idealista.pt/news/imobiliario/lojas/2026/11/20/79059-campo-novo-abre-portas-ao-comercio-e-lazer-junto-ao-estadio-de-alvalade",
-              "summary": "Norfin's King Street–backed mixed-use scheme at Campo Grande switched on roughly 10,300 m² of retail and dining — Pingo Doce, Honest Greens, Parfois, Brasserie de l'Entrecôte — with Sonae Sierra on leasing. The wider project adds 135 apartments and 9,500+ m² of offices.",
-              "why": "A fully-conceived, institution-grade mixed-use asset in a prime Lisbon node shows exactly where core capital still wants to be.",
-              "source": "idealista · 20 Nov"
-            },
-            {
-              "headline": "Porto's Antas Atrium launches a €50M third phase",
-              "url": "https://jornaleconomico.sapo.pt/noticias/antas-atrium-avanca-com-terceira-fase-do-investimento-de-50-milhoes-e-ja-tem-61-das-casas-reservadas/",
-              "summary": "The OODA-designed condominium — billed as Porto's largest residential operation under way — broke ground on 136 apartments (T0–T3, €199,500–€647,000), already 61% reserved, for 2028 delivery. Phase 2 is more than 95% sold.",
-              "why": "Deep pre-sales on a large scheme confirm resilient end-demand for new, amenity-rich stock even as headline prices cool.",
-              "source": "Jornal Económico · 20 Nov"
-            },
-            {
-              "headline": "A former factory becomes a new Olhão neighbourhood",
-              "url": "https://www.idealista.pt/news/imobiliario/construcao/2026/11/22/79100-onde-antes-havia-uma-fabrica-vai-agora-nascer-um-novo-bairro-em-olhao",
-              "summary": "An old industrial site in the Algarve town is being redeveloped into a mixed residential-and-leisure quarter — the latest brownfield conversion feeding Portugal's supply-starved coastal market.",
-              "why": "Brownfield regeneration is fast becoming the only practical way to add density in constrained, high-demand Algarve locations.",
-              "source": "idealista · 22 Nov"
-            }
-          ]
-        },
-        {
-          "label": "📐 Architecture & design",
-          "items": [
-            {
-              "headline": "The Seven revives bairro living in Beato",
-              "url": "https://www.idealista.pt/news/imobiliario/construcao/2026/11/22/79103-the-seven-leva-o-espirito-das-antigas-casas-de-bairro-ao-beato",
-              "summary": "A small Lisbon infill scheme of seven homes channels the character of the neighbourhood's old working-class houses — a design-led answer to Beato's rapid change around the Hub Criativo.",
-              "why": "Human-scale, context-sensitive infill is winning over buyers and planners alike as cookie-cutter density draws pushback.",
-              "source": "idealista · 22 Nov"
-            }
-          ]
-        },
-        {
-          "label": "⚖ Rules & regulation",
-          "items": [
-            {
-              "headline": "Portugal's housing tax package reshapes the maths",
-              "url": "https://belim.pt/noticias/novidades/incentivos-fiscais-a-habitacao-em-portugal-o-que-muda-com-o-decreto-lei-n-o-97-2026/",
-              "summary": "Decreto-Lei 97/2026 cuts IVA on housing construction to 6%, taxes qualifying \"moderate-rent\" income at a flat 10% IRS, and opens a new CIA affordable-rental regime with IMT, stamp-duty and AIMI exemptions — while non-resident buyers now face 7.5% IMT with the usual reliefs stripped.",
-              "why": "The incentives tilt returns decisively toward moderate-rent and affordable product; buying as a non-resident just got more expensive.",
-              "source": "Belim / DRE · in force 2026"
-            }
-          ]
-        },
-        {
-          "label": "📈 Market & macro",
-          "items": [
-            {
-              "headline": "Hotels drive €1.9bn into Portuguese property",
-              "url": "https://www.theportugalnews.com/news/2026-11-12/portugal-commercial-property-investment-reaches-19-billion/1115343",
-              "summary": "Commercial investment reached €1.9bn in the first nine months (Savills), up 3%, with hotels the top sector at €588m (+51%) and logistics up 68%. Q3 alone jumped 38% quarter-on-quarter to €659m, and international buyers took 72% of volume.",
-              "why": "Yield-seeking capital is rotating into hospitality and logistics — the sectors where Portugal's operational story is strongest.",
-              "source": "The Portugal News / Savills · 12 Nov"
-            },
-            {
-              "headline": "Lisbon price growth cools to 6.2%",
-              "url": "https://jornaleconomico.sapo.pt/noticias/preco-das-casas-desacelera-para-62-em-lisboa-no-terceiro-trimestre/",
-              "summary": "Confidencial Imobiliário clocked Lisbon home-price growth at 6.2% in Q3, down from 18.2% a year earlier, with prices essentially flat (+0.1%) for two straight quarters at €5,963/m². Sales fell 12.9% and the new-licensing pipeline dropped 44%.",
-              "why": "A soft landing in the capital — but the collapsing pipeline is quietly loading the next supply squeeze.",
-              "source": "Confidencial Imobiliário · 18 Nov"
-            },
-            {
-              "headline": "Five years on, Lisbon rents are up 76%",
-              "url": "https://www.idealista.pt/news/imobiliario/habitacao/2026/11/23/79004-habitacao-em-lisboa-em-5-anos-rendas-subiram-76-e-compra-de-casa-27",
-              "summary": "Over five years, buying a home in Lisbon has become 27% more expensive and renting 76% dearer, idealista data shows — rents compounding far faster than prices as would-be buyers stay in the rental pool.",
-              "why": "The widening rent-versus-buy spread is the clearest signal of where income returns are migrating in the capital.",
-              "source": "idealista · 23 Nov"
-            }
-          ]
-        }
-      ],
-      "readForFund": [
-        {
-          "lead": "Underwrite supply, not demand.",
-          "text": "With new-home licensing down 44%, scarcity — not absorption — is the thesis; permitted and near-complete stock commands the premium."
-        },
-        {
-          "lead": "Hotels are where the money went.",
-          "text": "At €588m and +51% YoY, hospitality is now the single largest investment class in Portugal, reshaping where yield-seeking capital competes."
-        },
-        {
-          "lead": "Lisbon resi is plateauing, not falling.",
-          "text": "Two quarters near +0.1% point to a soft landing, not a correction — constructive for stabilised assets, patient for developers banking on further upside."
-        },
-        {
-          "lead": "Logistics keeps compounding quietly.",
-          "text": "Up 68% YoY; Montijo, Sines and Matosinhos are the corridors to watch as the least crowded trade."
         }
       ]
     }
