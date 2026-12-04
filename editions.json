@@ -1,6 +1,128 @@
 {
-  "updated": "2026-12-03",
+  "updated": "2026-12-04",
   "editions": [
+    {
+      "date": "2026-12-04",
+      "label": "04 Dec",
+      "title": "Portugal house prices hit record €3,273/m² as rents fall 3%",
+      "summary": "Portuguese home asking prices hit a new record of €3,273/m² in November, up 6.8% on the year and rising in every single region. Yet asking rents moved the other way, falling 3% and snapping four straight months of gains. The interior is doing the heavy lifting — Alentejo prices jumped 13.9% while Lisbon crept up just 2.4%. Meanwhile capital keeps chasing income: commercial investment reached €1.9bn in nine months, with hotels up 51% and logistics up 68%. Net: buyers now pay more to own and slightly less to rent — and institutional money is backing beds and boxes, not city-centre flats.",
+      "hook": "Record prices, falling rents: Portugal's market splits in two.",
+      "sections": [
+        {
+          "label": "🤝 Deals & transactions",
+          "items": [
+            {
+              "headline": "Explorer Investments lines up Portuguese tourism assets",
+              "url": "https://www.idealista.pt/news/financas/investimentos/2026/11/27/79238-explorer-investments-prepara-jogada-no-tabuleiro-do-turismo-portugues",
+              "summary": "Portuguese private-equity house Explorer Investments is reported to be negotiating the purchase of tourism assets in Portugal, its latest move to scale up exposure to the country's booming hospitality sector.",
+              "why": "Hospitality is Portugal's hottest institutional play; a domestic PE firm scaling up signals continued appetite — and rising competition for hotel stock.",
+              "source": "idealista · 27 Nov"
+            },
+            {
+              "headline": "Casais takes 80% of Spain's ACR as Iberian deal flow runs both ways",
+              "url": "https://www.essential-business.pt/2026/12/03/portuguese-companies-turn-to-spain-for-acquisitions/",
+              "summary": "Construction group Casais agreed to acquire 80% of Spanish builder ACR, extending an industrialised-construction partnership. Portuguese buyers struck 40 M&A deals in Spain from January to October, against 34 Spanish deals into Portugal.",
+              "why": "Cross-border consolidation in construction points to scale economics in building — a lever on development cost and contractor capacity at home.",
+              "source": "Essential Business · 3 Dec"
+            }
+          ]
+        },
+        {
+          "label": "🏗 Developments & projects",
+          "items": [
+            {
+              "headline": "Albufeira marina readies 24 build-ready villa plots",
+              "url": "https://postal.pt/algarve/marina-de-albufeira-vai-receber-novo-empreendimento-residencial-com-24-moradias/",
+              "summary": "Algarve developer Margem Cosmopolita has completed more than €2M of infrastructure on a 30,000 m² site at Marina de Albufeira, releasing 24 fully serviced lots (472–1,378 m²) with approved projects for detached villas with private pools.",
+              "why": "Serviced, build-ready land in prime Algarve is scarce; it lets developers skip the slowest, riskiest part of the cycle — permitting and infrastructure.",
+              "source": "Postal · 27 Nov"
+            },
+            {
+              "headline": "ARY brings a comfort-and-sustainability play to Lisbon's Areeiro",
+              "url": "https://www.idealista.pt/news/imobiliario/construcao/2026/12/01/79174-areeiro-tem-um-novo-empreendimento-para-viver-lisboa-com-mais-conforto",
+              "summary": "A new residential development, ARY, is rising in Lisbon's Areeiro district, pitched to owner-occupiers on comfort and sustainability credentials in an established central neighbourhood.",
+              "why": "Energy-efficient new-build in proven Lisbon neighbourhoods is where end-user demand is deepest as buyers chase lower running costs.",
+              "source": "idealista · 1 Dec"
+            }
+          ]
+        },
+        {
+          "label": "📐 Architecture & design",
+          "items": [
+            {
+              "headline": "ATA stitches a Porto streetscape back together",
+              "url": "https://www.archdaily.com/1184924/costa-cabral-building-ata-atelier-tiago-antero-plus-entretempos",
+              "summary": "The newly completed 1,400 m² Costa Cabral Building, by ATA (Atelier Tiago Antero) and ENTRETEMPOS, fills an urban gap in Porto — matching neighbours' heights and alignments in concrete, wood and glass, with a set-back top floor to ease the transition.",
+              "why": "Infill done well is the playbook for dense-city development — adding homes on awkward plots without fighting the street or the planners.",
+              "source": "ArchDaily · completed 2026"
+            }
+          ]
+        },
+        {
+          "label": "⚖ Rules & regulation",
+          "items": [
+            {
+              "headline": "Buying off-plan may open a tax gap, idealista reports",
+              "url": "https://www.idealista.pt/news/imobiliario/habitacao/2026/12/03/79365-comprar-casas-em-planta-pode-dar-margem-para-fugir-ao-fisco",
+              "summary": "Purchasing homes \"em planta\" (off-plan) can create room to reduce tax exposure, idealista reports, because the tax treatment of pre-construction contracts can differ from that of completed, finished homes.",
+              "why": "Off-plan structuring changes true acquisition cost; developers pre-selling and investors buying forward should model the tax treatment — and expect scrutiny.",
+              "source": "idealista · 3 Dec"
+            },
+            {
+              "headline": "Ourém rezones land for 31 firms in €119M PDM revision",
+              "url": "https://www.diarioleiria.pt/2026/12/02/aprovado-projeto-para-1a-alteracao-ao-pdm/",
+              "summary": "Ourém's council approved the first amendment to its PDM revision, reclassifying non-urban land so 31 licensed companies can expand — some €119M of investment — with the reclassification reverting to rural soil if plans aren't built within four years.",
+              "why": "PDM changes are where development capacity is created; a \"use it or lose it\" clawback is a model other councils may copy — and a signal of where industrial land is opening up.",
+              "source": "Diário de Leiria · 2 Dec"
+            }
+          ]
+        },
+        {
+          "label": "📈 Market & macro",
+          "items": [
+            {
+              "headline": "House asking prices hit a record €3,273/m²",
+              "url": "https://www.diarioimobiliario.pt/Precos-das-casas-sobem-6-8-em-novembro-e-atingem-novo-maximo-diz-idealista",
+              "summary": "Asking prices rose 6.8% year-on-year in November to a new high of €3,273/m², climbing in all 20 district capitals. Alentejo (+13.9%) led the regions, while Lisbon rose just 2.4% yet stayed dearest at €6,235/m².",
+              "why": "The record shows affordability pressure is now national, not just coastal — and the fastest gains are inland, where entry prices and yields still work.",
+              "source": "idealista / Diário Imobiliário · 2 Dec"
+            },
+            {
+              "headline": "Rents fall 3%, breaking a four-month climb",
+              "url": "https://diarioimobiliario.pt/Rendas-das-casas-descem-3-em-novembro-apos-quatro-meses-de-subidas-diz-indice-do-idealista",
+              "summary": "Median asking rents fell 3% year-on-year and 5% month-on-month in November, to €16.3/m². Porto dropped 7.6% and Coimbra 15.3%, while Alentejo bucked the trend (+13.5%); Lisbon remains priciest at €22.4/m².",
+              "why": "A rental cool-down compresses gross yields in the big cities even as prices rise — tightening buy-to-rent maths and nudging capital toward higher-yielding assets and regions.",
+              "source": "idealista / Diário Imobiliário · 3 Dec"
+            },
+            {
+              "headline": "Commercial investment tops €1.9bn as hotels surge",
+              "url": "https://www.theportugalnews.com/news/2026-11-12/portugal-commercial-property-investment-reaches-19-billion/1115343",
+              "summary": "Commercial real-estate investment reached €1.9bn in the first nine months (Savills, +3% YoY), led by hotels at €588M (+51%) and logistics up 68%. International buyers were 72% of volume, and CBRE sees the full year topping €3bn.",
+              "why": "The money is voting for income and operational assets — hospitality and logistics — over offices (-17%) and living (-58%). It's the clearest read on where institutional appetite sits.",
+              "source": "The Portugal News / Savills · 12 Nov"
+            }
+          ]
+        }
+      ],
+      "readForFund": [
+        {
+          "lead": "Underwrite the divergence.",
+          "text": "Prices up while rents fall means cap-rate compression in Lisbon and Porto lettings — stress yield assumptions and lean to regions where rent growth is still positive."
+        },
+        {
+          "lead": "Follow the beds and boxes.",
+          "text": "Hotels (+51%) and logistics (+68%) are where capital concentrates; offices and \"living\" are out of favour. Point acquisitions accordingly."
+        },
+        {
+          "lead": "Land is the edge.",
+          "text": "Serviced plots (Albufeira) and PDM reclassifications (Ourém) create value before a brick is laid — while new licensing and off-plan tax nuances reshape the true cost of entry."
+        },
+        {
+          "lead": "Interior over coast for growth.",
+          "text": "Alentejo and Centro are posting double-digit price gains off low bases; the fastest appreciation — and the best entry yields — are increasingly inland."
+        }
+      ]
+    },
     {
       "date": "2026-12-03",
       "label": "3 Dec",
@@ -882,109 +1004,6 @@
         {
           "lead": "Price the public option.",
           "text": "Pre-emption is spreading to parishes — distressed and auctioned deals increasingly carry a right-to-match that costs time and certainty."
-        }
-      ]
-    },
-    {
-      "date": "2026-11-24",
-      "label": "24 Nov",
-      "title": "Golden Visa funds face 70% 'invest-in-Portugal' rule as Budget vote lands today",
-      "summary": "Portugal's governing parties want Golden Visa fund money pushed into the real economy. A 2027 State Budget amendment would force residency-qualifying funds to channel at least 70% of investment into capital or quasi-equity of Portuguese companies — squeezing the listed-share strategies that today hold close to €1bn. The decisive budget vote is expected today, with the rule set to take effect 1 May 2027. Meanwhile the Bank of Portugal spelled out how hot the market became: median sale prices are up 140% since 2017 and new rents up 114%. And commercial capital keeps flowing — €1.9bn in nine months, led by hotels and logistics. Net: capital is abundant and prices are stretched — and the rules are tightening around how foreign money gets in.",
-      "hook": "Portugal wants Golden Visa money to build companies, not buy shares.",
-      "sections": [
-        {
-          "label": "⚖ Rules & regulation",
-          "items": [
-            {
-              "headline": "Golden Visa funds would have to back Portuguese companies, not just buy their shares",
-              "url": "https://www.theportugalnews.com/news/2026-11-17/portugal-proposes-new-golden-visa-restrictions/1117580",
-              "summary": "PSD and CDS-PP have tabled a 2027 Budget amendment requiring residency-qualifying funds to direct at least 70% of investment into capital or quasi-equity financing of Portuguese firms, replacing the current fund route and largely excluding purchases of listed shares. A new €250,000 route for social-support facilities is added, and the research threshold is cut from €500,000 to €250,000, with effect from 1 May 2027.",
-              "why": "It rewires the main remaining Golden Visa channel toward funds that actually finance operating businesses — a tailwind for deal-led, company-backing strategies and a headwind for passive listed-equity vehicles.",
-              "source": "The Portugal News · 17 Nov"
-            }
-          ]
-        },
-        {
-          "label": "🤝 Deals & transactions",
-          "items": [
-            {
-              "headline": "Commercial real estate hits €1.9bn in nine months, with more, smaller deals",
-              "url": "https://www.theportugalnews.com/news/2026-11-12/portugal-commercial-property-investment-reaches-19-billion/1115343",
-              "summary": "Savills puts Jan–Sep commercial investment at €1.9bn (+3% YoY) across 75 deals (+36%), with international buyers now 72% of volume and the average ticket down to €24.9m. Hotels led at €588m (+51%) and logistics jumped to €248m (+68%), while offices (€195m, −17%) and living (€147m, −58%) retreated; CBRE reads the nine months at €2bn and forecasts over €3bn for the full year.",
-              "why": "A deeper, more liquid market with smaller tickets means execution and sourcing — not scarcity — now separate winners, and the money is voting for hotels, logistics and alternatives over core offices.",
-              "source": "The Portugal News · 12 Nov"
-            },
-            {
-              "headline": "A Portuguese sustainable-forestry investor pulls in new backers",
-              "url": "https://www.idealista.pt/news/financas/investimentos/2026/11/20/79060-empresa-de-investimento-em-florestas-portuguesas-com-novos-investidores",
-              "summary": "An investment firm building a new generation of sustainable Portuguese forests has brought new investors onto its register, extending the push of institutional capital into productive land and natural-capital plays alongside bricks-and-mortar.",
-              "why": "Land and forestry are becoming an investable, income-and-carbon asset class in Portugal — the same real-asset thesis that sits under a land-led fund, just a different crop.",
-              "source": "idealista · 20 Nov"
-            }
-          ]
-        },
-        {
-          "label": "👥 People & moves",
-          "items": [
-            {
-              "headline": "MELOM names Luís Camões as director-general to accelerate expansion",
-              "url": "https://www.idealista.pt/news/imobiliario/empresas/2026/11/22/79101-melom-aposta-em-luis-camoes-como-diretor-geral-para-acelerar-expansao",
-              "summary": "The estate-agency brand has handed its top operating role to Luís Camões, who brings a franchising background, as it pushes to open more offices and grow its network across the country.",
-              "why": "Franchise brands staffing up for expansion is a read on ground-level confidence — the people closest to transaction flow are betting volumes hold.",
-              "source": "idealista · 22 Nov"
-            }
-          ]
-        },
-        {
-          "label": "📈 Market & macro",
-          "items": [
-            {
-              "headline": "Bank of Portugal: home prices up 140%, rents up 114% since 2017",
-              "url": "https://omirante.pt/nacional/2026-11-20-precos-das-casas-dispararam-140-e-rendas-subiram-114-desde-2017-026d8c82",
-              "summary": "A Banco de Portugal study released 20 Nov finds median sale prices per m² rose 140% from 2017 to Q2 2026, and median new-contract rents 114%. Across 287 municipalities, prices more than doubled in 188 — and rose above 200% in 25, including Sintra, Seixal, Barreiro, Moita and Setúbal — with the sharpest pressure along the coast and in the Porto and Lisbon metros.",
-              "why": "The affordability gap is now a national, not coastal, story — which is exactly what keeps rental demand, supply incentives and policy risk all elevated.",
-              "source": "O Mirante · 20 Nov"
-            },
-            {
-              "headline": "In Lisbon, renting has outrun buying: +76% vs +27% over five years",
-              "url": "https://www.idealista.pt/news/imobiliario/habitacao/2026/11/23/79004-habitacao-em-lisboa-em-5-anos-rendas-subiram-76-e-compra-de-casa-27",
-              "summary": "Over the past five years the cost of renting a home in Lisbon has climbed roughly 76%, nearly three times the 27% rise in purchase prices — a widening gap that underlines how the squeeze has shifted onto tenants even as sale-price growth cools.",
-              "why": "Rents outpacing prices is the signature of a supply-starved market — it supports rental and build-to-rent income theses even where capital values look toppy.",
-              "source": "idealista · 23 Nov"
-            },
-            {
-              "headline": "'A golden opportunity': funds circle Portugal's affordable-housing gap",
-              "url": "https://www.idealista.pt/news/imobiliario/habitacao/2026/11/10/78769-casas-acessiveis-fundos-a-chegar-a-portugal-sao-oportunidade-de-ouro",
-              "summary": "Industry voices say investment funds are increasingly interested in accessible and affordable housing in Portugal, framing the structural shortage as a long-duration, policy-aligned opportunity rather than a social afterthought.",
-              "why": "Where institutional capital and public policy point the same way, risk-adjusted returns get more durable — affordable housing is becoming investable, not just worthy.",
-              "source": "idealista · 10 Nov"
-            },
-            {
-              "headline": "Northern Portugal emerges as a new destination for foreign investment",
-              "url": "https://www.idealista.pt/en/news/financial-advice-in-portugal/2026/11/16/78718-northern-portugal-emerges-as-a-new-destination-for-foreign-investment",
-              "summary": "A new route of foreign capital is taking shape in the North, where the region's industrial base and logistics strengths are drawing international investors onto Europe's map — broadening a story long dominated by Lisbon and the Algarve.",
-              "why": "The pricing frontier is moving — the North and inland corridors offer entry yields the overheated coast no longer does, if you can source and underwrite locally.",
-              "source": "idealista · 16 Nov"
-            }
-          ]
-        }
-      ],
-      "readForFund": [
-        {
-          "lead": "Underwrite the rule, not the visa.",
-          "text": "The 70% test punishes passive listed-share funds and favours vehicles that genuinely finance Portuguese operating companies — a deal-led model fits the new letter of the law."
-        },
-        {
-          "lead": "Prices are stretched; capital is not.",
-          "text": "Up 140% since 2017 with €1.9bn still chasing deals means discovery is dead — edge comes from sourcing and execution, not from \"cheap Portugal.\""
-        },
-        {
-          "lead": "Follow the yield into alternatives.",
-          "text": "Hotels (+51%) and logistics (+68%) are where capital is growing; core offices and student housing are in retreat."
-        },
-        {
-          "lead": "The map is moving.",
-          "text": "Foreign money is discovering the North's industrial base and the Setúbal peninsula — the entry-yield frontier is no longer just Lisbon and the Algarve."
         }
       ]
     }
