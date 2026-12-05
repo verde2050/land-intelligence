@@ -1,6 +1,114 @@
 {
-  "updated": "2026-12-04",
+  "updated": "2026-12-05",
   "editions": [
+    {
+      "date": "2026-12-05",
+      "label": "5 Dec",
+      "title": "Portugal CRE investment set to top €3bn as hotels surge — while Lisbon prices stall",
+      "summary": "Commercial real-estate investment is on course to clear €3bn in 2026 (CBRE), with hotels the runaway leader at €588M and +51%. The marquee deals keep landing: Park Hyatt is converting two 18th-century Lisbon palaces into a 121-room hotel, and Amancio Ortega just paid a record ~€100M for the Rossio Zara building. Even Lego's €1bn Estarreja plant underscores foreign capital's appetite for Portuguese ground. Yet the Lisbon housing engine is stalling: prices rose just 6.2% year-on-year (down from 18.2%), sales fell 12.9% and new licensing collapsed 44%. The money is rotating out of frothy residential and into income-producing hospitality, retail and logistics. Net: follow the allocations — they are moving decisively toward yield.",
+      "hook": "Capital is pouring into Portuguese bricks — just not into Lisbon flats.",
+      "sections": [
+        {
+          "label": "🤝 Deals & transactions",
+          "items": [
+            {
+              "headline": "Ortega's Pontegadea buys the Rossio Zara building for ~€100M",
+              "url": "https://brainsre.news/amancio-ortega-100-7-millones-mayor-zara-portugal/",
+              "summary": "Pontegadea, the family office of Zara founder Amancio Ortega, acquired the building housing Portugal's largest Zara on Lisbon's Rossio for about €100.7M — the biggest high-street retail transaction ever recorded in the country.",
+              "why": "Trophy high-street assets with blue-chip tenants are now trading at scale in Lisbon — a clear signal of institutional conviction in prime retail yields.",
+              "source": "brainsre · 25 Nov"
+            },
+            {
+              "headline": "Room00 takes over two Porto Ribeira properties from Carris for ~€10M",
+              "url": "https://www.democrata.es/en/economy/room00-group-takes-over-the-management-of-two-accommodations-in-oporto-for-close-to-10-million/",
+              "summary": "Hospitality group Room00 is taking over the management of two emblematic short-stay buildings in Porto's Ribeira from transport operator Carris, in a deal valued close to €10M.",
+              "why": "Operators are consolidating prime tourist-district stock in Porto — another sign that hospitality, not resi, is where yield-hungry capital is concentrating.",
+              "source": "democrata · 1 Dec"
+            }
+          ]
+        },
+        {
+          "label": "🏗 Developments & projects",
+          "items": [
+            {
+              "headline": "Park Hyatt to turn two 18th-century Lisbon palaces into a 121-room hotel",
+              "url": "https://www.hotel-online.com/news/park-hyatt-lisbon-to-debut-in-restored-18th-century-palaces-in-2030/",
+              "summary": "Geneva's Arab Bank (Switzerland) is sponsoring the conversion of the Palácio Calhariz-Palmela and Palácio Sobral, between Chiado and Bairro Alto, into Park Hyatt Lisbon plus 51 branded residences — the brand's second Portuguese project after Comporta, targeting 2030.",
+              "why": "Branded luxury hospitality and residences are anchoring Lisbon's prime-conversion pipeline, validating heritage-asset plays at the very top of the market.",
+              "source": "Hotel-Online · 30 Nov"
+            },
+            {
+              "headline": "Lego to build a €1bn automated factory in Estarreja",
+              "url": "https://euronews.com/2026/11/23/lego-to-build-1bn-factory-in-portugal-creating-more-than-1000-jobs",
+              "summary": "Lego will invest around €1bn in a 115,000 sqm, fully renewable-powered plant in Estarreja — its eighth factory worldwide — with construction slated for early 2027 and 1,000+ jobs.",
+              "why": "A billion-euro industrial anchor reshapes the central-region logistics and housing-demand map — exactly the kind of catalyst that lifts land and build-to-rent fundamentals around it.",
+              "source": "Euronews · 23 Nov"
+            }
+          ]
+        },
+        {
+          "label": "📐 Architecture & design",
+          "items": [
+            {
+              "headline": "Four Portuguese projects make the Dezeen Awards 2026 shortlist",
+              "url": "https://espacodearquitetura.com/noticias/quatro-projectos-portugueses-na-shortlist-dos-dezeen-awards-2026/",
+              "summary": "Extrastudio's Casa Plaj (Lourinhã), REDO's Mercado do Bairro Padre Cruz (Lisbon), OODA's Canning Factory conversion (Matosinhos) and Didier Faustino's Casa Sem Pele (Ribatejo) all reached the global architecture shortlist.",
+              "why": "Portugal's design reputation keeps compounding — a soft but real driver of the premium that well-designed Portuguese assets command with international buyers.",
+              "source": "Espaço de Arquitetura · Nov"
+            }
+          ]
+        },
+        {
+          "label": "⚖ Rules & regulation",
+          "items": [
+            {
+              "headline": "New Rental Investment Contracts (CIA) get a rulebook",
+              "url": "https://www.urbls.com/2026/11/16/investimento-arrendamento-cia-portugal/",
+              "summary": "Portaria 447-A/2026 regulates the Contratos de Investimento para Arrendamento: contracts of up to 25 years between investors and the State (via IHRU) carrying IMT, Stamp Duty and AIMI exemptions, IMI relief and reduced construction VAT for long-term residential rental projects that respect rent limits.",
+              "why": "Portugal is finally handing institutional landlords a defined, incentivised framework for build-to-rent — the clearest policy signal yet that the State wants private capital in regulated rental.",
+              "source": "urbls · 16 Nov"
+            }
+          ]
+        },
+        {
+          "label": "📈 Market & macro",
+          "items": [
+            {
+              "headline": "CRE investment set to top €3bn in 2026 as hotels surge",
+              "url": "https://www.theportugalnews.com/news/2026-11-12/portugal-commercial-property-investment-reaches-19-billion/1115343",
+              "summary": "Commercial property investment hit €1.9bn in the first nine months (Savills, +3% YoY), led by hotels at €588M (+51%) and logistics up 68%, while offices (-17%) and living (-58%) fell; CBRE expects the full year to clear €3bn.",
+              "why": "The capital rotation is unmistakable — hospitality and logistics are absorbing the allocations that once went to offices and student housing.",
+              "source": "The Portugal News · 12 Nov"
+            },
+            {
+              "headline": "Lisbon house-price growth stalls to 6.2%, down from 18.2%",
+              "url": "https://vidaimobiliaria.com/noticias/habitacao/subida-dos-pre%C3%A7os-das-casas-em-lisboa-abranda-para-62/",
+              "summary": "Confidencial Imobiliário data show Lisbon residential prices up just 6.2% year-on-year in Q3 2026 and only 0.1% quarter-on-quarter — the slowest in about five and a half years — as Jan–Sep sales fell 12.9% and new projects entering licensing dropped 44%.",
+              "why": "The capital's resi engine is visibly cooling, widening the gap between headline prices and thinning volumes — a buyer's-leverage window for patient capital.",
+              "source": "Vida Imobiliária · 18 Nov"
+            }
+          ]
+        }
+      ],
+      "readForFund": [
+        {
+          "lead": "Rotation, not retreat.",
+          "text": "Capital isn't leaving Portugal — it's moving from resi and offices into hotels, logistics and prime retail. Position where the allocations are actually flowing."
+        },
+        {
+          "lead": "BTR just got a rulebook.",
+          "text": "The CIA regime gives institutional rental projects defined tax treatment and 25-year horizons — the policy green light for structured build-to-rent."
+        },
+        {
+          "lead": "A Lisbon buyer's market is forming.",
+          "text": "Stalling prices and collapsing licensing mean less competition and better entry pricing for developers willing to underwrite through the slowdown."
+        },
+        {
+          "lead": "Anchors make land.",
+          "text": "A €1bn Lego plant does more for surrounding land and rental demand than any price index — follow the catalysts, not the averages."
+        }
+      ]
+    },
     {
       "date": "2026-12-04",
       "label": "04 Dec",
@@ -903,107 +1011,6 @@
         {
           "lead": "Supply is the medium-term story.",
           "text": "Lisbon licensing down 44% and Porto leaning on rehab means today's cooling masks a tightening pipeline that supports values into 2027–28."
-        }
-      ]
-    },
-    {
-      "date": "2026-11-25",
-      "label": "25 Nov",
-      "title": "Casais buys 80% of Spain's ACR to build Iberia's off-site construction leader",
-      "summary": "Grupo Casais is acquiring 80% of Spanish builder ACR, buying out founder Javier Osés to create what it calls an Iberian leader in off-site, industrialised construction. ACR brings ~€230M of 2026 revenue and about 350 staff; Casais, Portugal's second-largest builder, runs ~€1.3bn and 8,000 people. Management guides the enlarged group to ~€1.7bn in 2027. The deal builds on their June CREE Iberia joint venture and makes Spain a core market alongside Portugal and Angola. For a sector fighting cost and labour inflation, the bet is that factory-built blocks ship faster, cheaper and greener. Net: consolidation and industrialisation are becoming the competitive edge in Iberian development.",
-      "hook": "Portugal's Casais just bought its way to the front of industrialised building.",
-      "sections": [
-        {
-          "label": "🤝 Deals & transactions",
-          "items": [
-            {
-              "headline": "Casais buys 80% of Spain's ACR to lead Iberian off-site construction",
-              "url": "https://www.idealista.pt/news/imobiliario/empresas/2026/11/24/79168-grupo-casais-compra-80-do-grupo-de-construcao-espanhol-acr",
-              "summary": "Braga's Grupo Casais is taking 80% of Pamplona-based ACR from founder Javier Osés, with CEO Michel Elizalde staying on. ACR is fully industrialised, closing 2026 near €230M revenue with ~350 staff; the enlarged Casais group guides to ~€1.7bn in 2027.",
-              "why": "Scale plus factory-built capacity is the new moat — it compresses time and cost on the residential, student and hotel product a fund actually develops.",
-              "source": "idealista / ECO · 24 Nov"
-            }
-          ]
-        },
-        {
-          "label": "🏗 Developments & projects",
-          "items": [
-            {
-              "headline": "Porto breaks ground on its largest affordable rental scheme — 331 homes",
-              "url": "https://www.theportugalnews.com/news/2026-11-24/portugals-largest-affordable-rental-project-begins-in-porto/1121388",
-              "summary": "Cartes Living, a €55M build-to-rent development in Campanhã, pairs Sonae Sierra and Solive (Tecnibuild + Legendre) with Porto City Council. 331 studios-to-T3 units, rents capped €537–€971, completion 2029 under the \"Porto com Sentido\" programme.",
-              "why": "A template for private capital in regulated affordable rent — long leases, municipal management and below-market caps, a structure institutional money is increasingly underwriting.",
-              "source": "The Portugal News / ECO · 24 Nov"
-            },
-            {
-              "headline": "Vanguard Properties lines up a 700,000 m² pipeline in Portugal",
-              "url": "https://www.idealista.pt/news/imobiliario/habitacao/2026/11/24/79154-vanguard-properties-prepara-futuro-com-700-mil-m2-em-portugal",
-              "summary": "The developer founded by French investor Claude Berda is positioning roughly 700,000 m² of future projects across Portugal, holding its luxury-residential focus as it executes its Lisbon and Comporta schemes.",
-              "why": "One of the market's biggest promoters signalling a deep forward pipeline is a read on where high-end supply — and competition for prime land — is heading.",
-              "source": "idealista · 24 Nov"
-            }
-          ]
-        },
-        {
-          "label": "📐 Architecture & design",
-          "items": [
-            {
-              "headline": "A centuries-old palace by the Tejo reborn as 15 tourist apartments",
-              "url": "https://www.idealista.pt/news/imobiliario/construcao/2026/11/24/79164-antigo-palacio-junto-ao-tejo-renasce-com-15-apartamentos-turisticos",
-              "summary": "A near-300-year-old riverside palace in Lisbon is being converted into 15 serviced tourist apartments — the latest heritage building repositioned as high-end short-stay product.",
-              "why": "Heritage-to-hospitality conversions keep absorbing Lisbon's prime stock — strong value-add returns, but squarely in the path of tightening AL and licensing rules.",
-              "source": "idealista · 24 Nov"
-            }
-          ]
-        },
-        {
-          "label": "⚖ Rules & regulation",
-          "items": [
-            {
-              "headline": "Parishes to get first refusal on seized properties",
-              "url": "https://www.idealista.pt/news/imobiliario/habitacao/2026/11/24/79152-freguesias-terao-direito-de-preferencia-na-compra-de-imoveis-penhorados",
-              "summary": "A new measure would give freguesias (civil parishes) a right of preference to buy foreclosed and seized properties, extending to the most local tier of government the pre-emption rights municipalities already hold, aimed at growing public housing stock.",
-              "why": "Another pre-emption layer means more deals carry a public right-to-match — a timing and certainty risk to price into any acquisition of distressed or auctioned assets.",
-              "source": "idealista · 24 Nov"
-            }
-          ]
-        },
-        {
-          "label": "📈 Market & macro",
-          "items": [
-            {
-              "headline": "Commercial property investment nears €2bn as hotels lead",
-              "url": "https://www.theportugalnews.com/news/2026-11-12/portugal-commercial-property-investment-reaches-19-billion/1115343",
-              "summary": "Portugal drew €1.9–2bn of commercial real-estate investment in the first nine months (Savills/CBRE), with hotels at €588M (+51%) the standout, industrial/logistics up 68%, and 72% of capital from abroad. CBRE sees €3bn+ for the full year.",
-              "why": "Capital is broadening and going international — more, smaller deals and record hotel appetite signal liquidity well beyond the trophy trades.",
-              "source": "The Portugal News (Savills/CBRE) · 12 Nov"
-            },
-            {
-              "headline": "Lisbon house prices cool to +6.2% as the market plateaus",
-              "url": "https://jornaleconomico.sapo.pt/noticias/preco-das-casas-desacelera-para-62-em-lisboa-no-terceiro-trimestre/",
-              "summary": "Confidencial Imobiliário puts Lisbon price growth at 6.2% in Q3, down from 18.2% a year earlier, with prices essentially flat quarter-on-quarter (+0.1%) for six months. Lisbon sales fell 12.9% over nine months and new licensing dropped 44%.",
-              "why": "A genuine plateau on thin supply: softer prices meet a 44% collapse in new permits, tightening the pipeline that will set rents and values in 2027–28.",
-              "source": "Confidencial Imobiliário · 18 Nov"
-            }
-          ]
-        }
-      ],
-      "readForFund": [
-        {
-          "lead": "Industrialisation is consolidating.",
-          "text": "Casais buying ACR puts off-site capacity and scale at the centre of who wins Iberian development — underwrite build method, not just location."
-        },
-        {
-          "lead": "Regulated rent is now investable.",
-          "text": "Porto's €55M, 331-home BTR shows private capital structuring around municipal caps and long leases — a repeatable affordable-rent template."
-        },
-        {
-          "lead": "Supply is the real story.",
-          "text": "A 44% drop in Lisbon licensing against a price plateau means the squeeze moves from today's prices to tomorrow's scarcity."
-        },
-        {
-          "lead": "Price the public option.",
-          "text": "Pre-emption is spreading to parishes — distressed and auctioned deals increasingly carry a right-to-match that costs time and certainty."
         }
       ]
     }
