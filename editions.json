@@ -1,6 +1,95 @@
 {
-  "updated": "2026-12-05",
+  "updated": "2026-12-06",
   "editions": [
+    {
+      "date": "2026-12-06",
+      "label": "6 Dec",
+      "title": "Portugal commercial property on track for €3bn in 2026; foreign buyers now 72%",
+      "summary": "Portugal's commercial real estate market is on course for its strongest year yet. Investment reached roughly €2 billion in the first nine months and CBRE expects the year to clear €3 billion. International investors now make up 72% of that capital, up from 62%, led by Spain, the UK, France and the US. Hotels are the engine — €588m and up 51% — while logistics jumped 68% and retail share slipped. The pipeline keeps filling: a five-star resort just traded in Comporta, regional developers are launching hundreds of homes, and Portugal is readying a record delegation for MIPIM 2027. Net: capital is abundant and getting more selective — hospitality, logistics and prime living are where it is going.",
+      "hook": "Portugal's property market is ending 2026 flush with foreign capital.",
+      "sections": [
+        {
+          "label": "🤝 Deals & transactions",
+          "items": [
+            {
+              "headline": "Another five-star resort trades hands in Comporta–Melides",
+              "url": "https://latribunedelhotellerie.com/resort-comporta-melides-investisseur-cbre/",
+              "summary": "An undisclosed international investor has bought the development site for a ~50-unit, five-star resort on the Alentejo coast — private villas, restaurants, pools and a low-density design across ~6,000 m². CBRE Portugal advised on the sale; no operator has been named.",
+              "why": "Comporta keeps pulling marquee capital — alongside a Park Hyatt and a 2028 Six Senses — confirming the luxury-resort thesis for Portugal's coast and a market where land with approvals commands a premium.",
+              "source": "La Tribune de l'Hôtellerie · 4 Dec"
+            }
+          ]
+        },
+        {
+          "label": "🏗 Developments & projects",
+          "items": [
+            {
+              "headline": "JOM to build 100 apartments in Penafiel as part of a 525-home push",
+              "url": "https://valsousatv.sapo.pt/2026/12/05/jom-investimentos-vai-construir-100-apartamentos-em-penafiel-num-investimento-imobiliario-de-mais-de-60-milhoes-de-euros/",
+              "summary": "JOM Investimentos unveiled Largo da Ramada, a 100-unit T0–T2 scheme in Guilhufe, Penafiel — the largest piece of a four-project, €60M+ portfolio spanning ~30,000 m². A further 304 homes are in licensing in Águeda and Guimarães, and the developer launched a digital sales platform.",
+              "why": "Regional developers are scaling production outside Lisbon and Porto — where land is cheaper and approvals faster — bringing volume supply to secondary markets the larger funds have underserved.",
+              "source": "Vale do Sousa TV · 5 Dec"
+            },
+            {
+              "headline": "Marina de Albufeira readies 24 serviced villa plots for sale",
+              "url": "https://postal.pt/algarve/marina-de-albufeira-vai-receber-novo-empreendimento-residencial-com-24-moradias/",
+              "summary": "Margem Cosmopolita has finished €2M+ of infrastructure on 30,000+ m² beside the Marina de Albufeira, releasing 24 construction-ready lots of 472–1,378 m² with approved villa designs. Buyers can take a single plot or all 24.",
+              "why": "Serviced, fully-permitted land is a scarce, high-margin product in the Algarve; packaging lots this way lets developers skip the slowest, riskiest phase — planning — and move straight to build.",
+              "source": "Postal / idealista · 2 Dec"
+            }
+          ]
+        },
+        {
+          "label": "⚖ Rules & regulation",
+          "items": [
+            {
+              "headline": "State mortgage guarantee for under-35s extended to end-2027",
+              "url": "https://www.theportugalnews.com/news/2026-12-04/portugal-extends-mortgage-guarantee-for-young-homebuyers/1126379",
+              "summary": "The scheme that lets banks finance up to 100% for first-time buyers aged 18–35 (on homes up to €450,000) will run another year, the Treasury confirmed at Lisbon's Money Summit. It has backed ~50,000 loans worth ~€10bn since 2025 — about half of all mortgages to under-35s — and will extend to self-build and modular housing in 2027.",
+              "why": "The guarantee underpins a huge slice of entry-level demand; its extension keeps a floor under sub-€450k pricing and signals where policy wants new supply built — now including modular and self-build.",
+              "source": "The Portugal News · 4 Dec"
+            }
+          ]
+        },
+        {
+          "label": "📈 Market & macro",
+          "items": [
+            {
+              "headline": "Commercial investment nears €2bn by September, with €3bn in sight",
+              "url": "https://www.theportugalnews.com/news/2026-11-12/portugal-commercial-property-investment-reaches-19-billion/1115343",
+              "summary": "Portugal drew ~€1.9–2.0bn of commercial real estate investment in the first nine months (+3–6% YoY) across 75 deals, and CBRE expects the full year to top €3bn. Hotels led at €588m (+51%), logistics rose 68%, while retail and living fell; international investors made up 72% of the total.",
+              "why": "The mix is the message — capital is rotating hard into hospitality and logistics and away from offices and student housing, a clear steer on where underwriting pencils out right now.",
+              "source": "The Portugal News / Savills · 12 Nov"
+            },
+            {
+              "headline": "Portugal to bring a record delegation to MIPIM 2027 amid a 300k-home gap",
+              "url": "https://www.essential-business.pt/2026/12/04/portugal-heads-to-mipim-2027-with-a-record-delegation-and-a-housing-challenge/",
+              "summary": "Around 85 municipalities — up from 60 — plan to join Portugal's largest-ever MIPIM presence in Cannes next March. Industry bodies peg the national housing shortfall at ~300,000 homes (Portugal builds ~20 homes per 1,000 people vs ~50 in the EU), with a €500m affordable-housing line from Banco Português de Fomento and calls for pre-licensed land and a national licensing platform.",
+              "why": "The supply gap is the structural tailwind under Portuguese real estate — and the push for pre-licensed land and faster permitting points to where the next wave of developable opportunities and public-private deals will open up.",
+              "source": "Essential Business · 4 Dec"
+            }
+          ]
+        }
+      ],
+      "readForFund": [
+        {
+          "lead": "Hospitality and logistics are where the money is.",
+          "text": "Hotels (+51%) and logistics (+68%) are carrying the year while offices and student housing shrink — underwrite the sectors capital is actually chasing."
+        },
+        {
+          "lead": "Permitted land beats raw land.",
+          "text": "From Albufeira's serviced lots to the calls for pre-licensed sites at MIPIM, the market is paying up to skip planning risk — the scarce product is shovel-ready."
+        },
+        {
+          "lead": "Policy is propping up the entry level.",
+          "text": "The under-35 guarantee — now to 2027, soon covering modular — keeps demand firm below €450k and signals where the state wants supply built."
+        },
+        {
+          "lead": "Foreign capital is abundant but selective.",
+          "text": "At 72% of investment and rising, international money keeps flowing in — concentrating in prime living, resorts and sheds, not everything."
+        }
+      ]
+    },
     {
       "date": "2026-12-05",
       "label": "5 Dec",
@@ -884,133 +973,6 @@
         {
           "lead": "Foreign capital is the market.",
           "text": "At 72% of all deals and 90%+ of hotels, offshore buyers set pricing — a tailwind for well-structured vehicles, but a crowded field at the larger end."
-        }
-      ]
-    },
-    {
-      "date": "2026-11-26",
-      "label": "26 Nov",
-      "title": "Ortega family buys the Rossio's Zara block — Portugal's biggest-ever high-street deal",
-      "summary": "The Ortega family — the billionaires behind Inditex — have acquired the Lisbon block that houses Zara's Rossio flagship, in what CBRE calls the largest high-street retail deal ever done in Portugal. The fully rehabilitated 9,700 sqm building, eight floors in the historic core, was sold by Rossio Pombalino, a fund managed by Square Asset Management; the price was not disclosed. It lands as international capital floods back: commercial investment hit €1.9bn in nine months, up 3%, with foreign buyers now 72% of the market. The same week, Porto broke ground on its biggest-ever affordable-rent scheme and a reworked rental law moved to ease landlord risk. Net: trophy street-front and institutional capital are leading this cycle — even as housing volumes cool.",
-      "hook": "Inditex's founding family just bought the Rossio block that houses Zara's flagship.",
-      "sections": [
-        {
-          "label": "🤝 Deals & transactions",
-          "items": [
-            {
-              "headline": "Ortega family buys the Rossio's Zara block — a record high-street deal",
-              "url": "https://jornaleconomico.sapo.pt/noticias/maior-negocio-de-comercio-de-rua-em-portugal-envolve-edificio-da-zara-no-rossio-comprado-pela-familia-ortega/",
-              "summary": "The family of Inditex founder Amancio Ortega has bought the rehabilitated 9,700 sqm block on Lisbon's Rossio that has housed Zara's flagship since 2024, in a deal CBRE bills as the biggest high-street retail transaction in Portuguese history. Seller Rossio Pombalino (Square Asset Management) did not disclose the price.",
-              "why": "Prime, scarce street-front in the historic core is trading to ultra-long-hold private capital — a sign that trophy retail yields are compressing and that the Baixa–Chiado axis is now institutional-grade.",
-              "source": "Jornal Económico · 25 Nov"
-            },
-            {
-              "headline": "Casas do Barlavento acquires PPI Real Estate in the Algarve",
-              "url": "https://www.theportugalnews.com/news/2026-11-12/casas-do-barlavento-acquires-ppi-real-estate/1115446",
-              "summary": "Algarve agency Casas do Barlavento has acquired brokerage PPI Real Estate, consolidating residential sales across the western Algarve.",
-              "why": "Agency M&A is a quiet tell on where transaction volume and margins are heading — scale is becoming the defence as resale volumes soften.",
-              "source": "The Portugal News · 12 Nov"
-            }
-          ]
-        },
-        {
-          "label": "🏗 Developments & projects",
-          "items": [
-            {
-              "headline": "Porto breaks ground on its largest affordable-rent scheme — 331 homes",
-              "url": "https://eco.sapo.pt/2026/11/24/municipio-do-porto-vai-pagar-27-milhoes-para-garantir-331-casas-com-rendas-acessiveis/",
-              "summary": "Sonae Sierra and Solive have started building 331 build-to-rent homes at affordable rents in Porto — a €55m scheme in which the city will pay roughly €27m over the lease term to guarantee the below-market rents, making it the country's largest affordable BtR project.",
-              "why": "A template for public-private BtR: municipal rent top-ups de-risk the cash flow and make sub-market residential investable — worth watching for funds eyeing regulated-rent product.",
-              "source": "ECO · 24 Nov"
-            },
-            {
-              "headline": "Solyd advances a new phase of its Altear masterplan in Alta de Lisboa",
-              "url": "https://www.idealista.pt/news/imobiliario/construcao/2026/11/24/79141-altear-ganha-um-novo-horizonte-na-alta-de-lisboa",
-              "summary": "Solyd is launching a further phase of Altear, its multi-building residential masterplan in Lisbon's Alta de Lisboa, extending one of the capital's largest private housing pipelines; entry-level T1 apartments have started around €240k.",
-              "why": "Delivery of mid-market new-build at scale is rare in Lisbon; developers with land banks and a masterplan can keep pricing ahead of a cooling resale market.",
-              "source": "idealista · 24 Nov"
-            },
-            {
-              "headline": "Five residential rehabilitation projects move forward in Porto",
-              "url": "https://www.idealista.pt/news/imobiliario/construcao/2026/11/25/79182-porto-ganha-nova-vida-com-cinco-projetos-de-reabilitacao-residencial",
-              "summary": "Five new residential rehabilitation schemes are advancing across Porto, adding renovated housing within the city's historic fabric.",
-              "why": "Rehab-led supply keeps Porto's pipeline alive where ground-up land is scarce; adaptive reuse remains the main route to new homes in the northern capital.",
-              "source": "idealista · 25 Nov"
-            }
-          ]
-        },
-        {
-          "label": "👥 People & moves",
-          "items": [
-            {
-              "headline": "Marta Costa named Director-General of Fomento Fundos",
-              "url": "https://jornaleconomico.sapo.pt/noticias/marta-costa-nomeada-diretora-geral-da-fomento-fundos/",
-              "summary": "Marta Costa takes over as Director-General of Fomento – Fundos de Investimento Imobiliário (SGOIC), the real-estate fund arm of state-owned Banco Português de Fomento, which manages five funds including the business-support and Revive Natureza vehicles. She will lead investment and asset management.",
-              "why": "The state's property-fund platform shapes tourism and industrial deployment and co-invests alongside private capital — leadership here signals where public money will back projects next.",
-              "source": "Jornal Económico · 2 Nov"
-            }
-          ]
-        },
-        {
-          "label": "📐 Architecture & design",
-          "items": [
-            {
-              "headline": "Risco revives the Convento do Beato church as an events venue",
-              "url": "https://www.diarioimobiliario.pt/Antiga-igreja-do-Convento-do-Beato-renasce-com-projeto-de-reabilitacao-da-Risco",
-              "summary": "Lisbon studio Risco has rehabilitated the roughly 400-year-old former church of the Convento do Beato into \"The Chapel,\" a 500-capacity corporate-and-cultural events space, in a conversion put at about €6m.",
-              "why": "Heritage adaptive reuse is turning hard-to-let protected buildings into income-producing hospitality — a playbook for monetising Portugal's deep stock of listed assets.",
-              "source": "Diário Imobiliário · Nov"
-            }
-          ]
-        },
-        {
-          "label": "⚖ Rules & regulation",
-          "items": [
-            {
-              "headline": "Reworked rental law aims to cut landlord risk",
-              "url": "https://www.idealista.pt/news/imobiliario/habitacao/2026/11/12/78819-nova-lei-das-rendas-vai-equilibrar-relacao-entre-inquilinos-e-senhorios",
-              "summary": "Portugal's reworked arrendamento (rental) law is being framed to \"reduce risks for landlords\" and rebalance the landlord-tenant relationship, with measures aimed at faster dispute resolution and greater contractual certainty for owners. Verify the final text in Diário da República before acting.",
-              "why": "Landlord-friendly reform is the single biggest swing factor for residential yield in Portugal — if non-payment and eviction risk genuinely fall, stock returns to the long-let market.",
-              "source": "idealista · 12 Nov"
-            }
-          ]
-        },
-        {
-          "label": "📈 Market & macro",
-          "items": [
-            {
-              "headline": "Commercial investment hits €1.9bn as foreign capital dominates",
-              "url": "https://www.theportugalnews.com/news/2026-11-12/portugal-commercial-property-investment-reaches-19-billion/1115343",
-              "summary": "Portugal drew €1.9bn of commercial real-estate investment in the first nine months of 2026 (up 3%), per Savills, with hotels up 51% to €588m and industrial/logistics up 68% to €248m; international investors made up 72% of the total, against 62% a year earlier.",
-              "why": "Capital is rotating into hospitality and logistics while offices and shopping centres lag — a clear steer on where institutional demand and pricing power now sit.",
-              "source": "The Portugal News / Savills · 12 Nov"
-            },
-            {
-              "headline": "Lisbon house-price growth cools to 6.2% as sales fall",
-              "url": "https://vidaimobiliaria.com/noticias/habitacao/subida-dos-precos-das-casas-em-lisboa-abranda-para-62/",
-              "summary": "Lisbon home prices rose just 6.2% year-on-year in Q3 2026 — down from 18.2% a year earlier — to an average €5,963/m², while sales fell 12.9% and the new-build licensing pipeline dropped 44%, per Confidencial Imobiliário.",
-              "why": "The capital is cooling fastest on both price and volume, but a shrinking supply pipeline sets up renewed scarcity — a mixed signal for entry timing versus medium-term upside.",
-              "source": "Confidencial Imobiliário / Vida Imobiliária · 18 Nov"
-            }
-          ]
-        }
-      ],
-      "readForFund": [
-        {
-          "lead": "Trophy over volume.",
-          "text": "Record street-front and hotel pricing while housing sales fall shows capital chasing scarce, income-producing assets — not broad residential beta."
-        },
-        {
-          "lead": "Policy is the yield lever.",
-          "text": "A landlord-friendlier rental law could re-rate long-let residential more than any price move — track the final text in Diário da República before modelling."
-        },
-        {
-          "lead": "Public money de-risks affordable BtR.",
-          "text": "Porto's €27m rent guarantee shows municipalities will backstop sub-market rents — a route to investable regulated product for patient capital."
-        },
-        {
-          "lead": "Supply is the medium-term story.",
-          "text": "Lisbon licensing down 44% and Porto leaning on rehab means today's cooling masks a tightening pipeline that supports values into 2027–28."
         }
       ]
     }
