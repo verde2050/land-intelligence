@@ -1,6 +1,107 @@
 {
-  "updated": "2026-12-06",
+  "updated": "2026-12-07",
   "editions": [
+    {
+      "date": "2026-12-07",
+      "label": "7 Dec",
+      "title": "Portuguese house prices up 60% in four years as the territorial gap widens — INE",
+      "summary": "New INE data put the median sale price of family housing at €2,076/m² in 2025, up 60% since 2021. Rents followed, up 47% on new contracts, with Lisbon dearest at €14.62/m². But the real story is divergence: Setúbal jumped 78% while the gap between dense and sparse areas widened to 2.86×. Capital keeps arriving — commercial investment hit €1.9–2.0bn in nine months, led by hotels. Developers are moving on supply too, from JOM's €60M four-city push to a 171-bed student block on Avenida Almirante Reis. Net: prices are still climbing, but where you build now matters as much as whether you build.",
+      "hook": "House prices are up 60% in four years — and the map is splitting.",
+      "sections": [
+        {
+          "label": "🤝 Deals & transactions",
+          "items": [
+            {
+              "headline": "Commercial property investment hits €1.9bn — hotels do the heavy lifting",
+              "url": "https://www.theportugalnews.com/news/2026-11-12/portugal-commercial-property-investment-reaches-19-billion/1115343",
+              "summary": "Portugal drew €1.9bn of commercial real-estate investment in the first nine months of 2026 (Savills), up 3% year-on-year; CBRE puts it at €2bn and sees the full year topping €3bn. Hotels led with €588M (+51%), and logistics surged 68%.",
+              "why": "Hotels and sheds are where the momentum and yield sit; offices (−17%) and living (−58%) are cooling — a map of where fresh capital is actually competing.",
+              "source": "The Portugal News · 12 Nov"
+            }
+          ]
+        },
+        {
+          "label": "🏗 Developments & projects",
+          "items": [
+            {
+              "headline": "JOM unveils four schemes, 221 homes, €60M — with Haier inside",
+              "url": "https://pressnet.pt/2026/12/04/jom-apresenta-quatro-projetos-imobiliarios-com-221-habitacoes-e-parceria-com-a-haier/",
+              "summary": "Guimarães-based JOM Investimentos presented four residential projects in Porto, Aveiro, Penafiel and Portimão — 221 homes for over €60M — with appliance giant Haier signed as official partner to kit out the new homes.",
+              "why": "A regional player spreading €60M across four secondary cities is a bet on demand outside the Lisbon and Porto core; the brand tie-up is a spec-differentiation play on new build.",
+              "source": "Pressnet · 4 Dec"
+            },
+            {
+              "headline": "Almirante Reis block heads to council: 171 student beds, a brewery reborn",
+              "url": "https://noticiaslx.pt/2026/12/05/quarteirao-da-portugalia-residencia/",
+              "summary": "Plans for the 6,740 m² Quarteirão da Portugália on Avenida Almirante Reis go before Lisbon's council on 9 Dec: 171 student units, 79 homes (12 affordable), parking, and rehab of the listed Cervejaria Portugália and former brewery. The site belongs to the Fundo Sete Colinas.",
+              "why": "Purpose-built student housing plus heritage conversion on a prime axis — if approved after years of tower rejections, a template for mixed-use density city hall can live with.",
+              "source": "Lusa / NotíciasLx · 5 Dec"
+            },
+            {
+              "headline": "Marina Grande: 24 serviced villa lots go to market in Albufeira",
+              "url": "https://postal.pt/algarve/marina-de-albufeira-vai-receber-novo-empreendimento-residencial-com-24-moradias/",
+              "summary": "Developer Margem Cosmopolita has finished €2M of infrastructure across 30,000 m² beside Albufeira's marina and is releasing 24 fully serviced lots (472–1,378 m²) with approved villa designs, private pools and garages.",
+              "why": "Serviced-land plays de-risk the Algarve cycle — sell permitted, infrastructure-ready plots and monetise without carrying vertical construction risk.",
+              "source": "Postal · 27 Nov"
+            }
+          ]
+        },
+        {
+          "label": "👥 People & moves",
+          "items": [
+            {
+              "headline": "Savills names Campoy CEO for Iberia from January",
+              "url": "https://executivedigest.sapo.pt/savills-nomeia-alejandro-campoy-novo-ceo-para-portugal-e-espanha-a-partir-de-2027/",
+              "summary": "Alejandro Campoy becomes CEO of Savills Iberia — Portugal and Spain — on 1 Jan 2027. Jaime Pascual-Sanchiz steps up to CEO for Continental Europe and executive chairman of the Iberian business.",
+              "why": "Leadership at a top-three agency steers mandates and market reads; running Iberia under one CEO underlines how closely Lisbon and Madrid capital are now managed as a single book.",
+              "source": "Executive Digest · 10 Nov"
+            }
+          ]
+        },
+        {
+          "label": "⚖ Rules & regulation",
+          "items": [
+            {
+              "headline": "The fine print of DL 97/2026: 6% VAT, 7.5% IMT, a 5% fund rate",
+              "url": "https://belim.pt/noticias/novidades/incentivos-fiscais-a-habitacao-em-portugal-o-que-muda-com-o-decreto-lei-n-o-97-2026/",
+              "summary": "Portugal's housing tax package (Decreto-Lei 97/2026) is in force: 6% VAT on qualifying construction and renovation, a 7.5% IMT rate on non-resident buyers, IRS capital-gains relief for reinvesting in moderate-rent housing, and new CIA investment contracts with IMI exemptions. Qualifying rental income inside investment funds can be taxed at just 5%.",
+              "why": "For a fund, the 5% OIA rate and CIA/IMI exemptions rewrite moderate-rent underwriting — the state is effectively paying sponsors to build regulated rental stock.",
+              "source": "BELIM Tax Law · updated Nov"
+            }
+          ]
+        },
+        {
+          "label": "📈 Market & macro",
+          "items": [
+            {
+              "headline": "INE: prices up 60% in four years, Setúbal up 78%",
+              "url": "https://noticias-oeiras.pt/2026/12/06/precos-das-casas-em-portugal-subiram-60-em-quatro-anos-e-diferencas-entre-territorios-agravaram-se/",
+              "summary": "INE data show the median sale price of family housing reached €2,076/m² in 2025, up 60% from 2021; new-contract rents rose 47% (Lisbon €14.62/m²). Setúbal led gains at +78%, and the dense-versus-sparse price ratio widened from 2.45× to 2.86×.",
+              "why": "The spread is the opportunity — commuter belts like Setúbal are repricing fastest while the interior lags, so location selection now drives returns more than the cycle.",
+              "source": "INE via Notícias de Oeiras · 6 Dec"
+            }
+          ]
+        }
+      ],
+      "readForFund": [
+        {
+          "lead": "Build where the state pays you.",
+          "text": "DL 97/2026's 5% fund rate and moderate-rent reliefs tilt the maths toward regulated rental over speculative sale."
+        },
+        {
+          "lead": "Follow the spread, not the average.",
+          "text": "Setúbal +78% against a lagging interior means the commuter belt, not prime Lisbon, is where repricing still has room."
+        },
+        {
+          "lead": "Capital is crowding hotels and sheds.",
+          "text": "With offices and living cooling, logistics (+68%) and hospitality (+51%) are where competition — and pricing power — now sit."
+        },
+        {
+          "lead": "Serviced land and PBSA de-risk the cycle.",
+          "text": "Albufeira's lots and the Almirante Reis student block show two ways to monetise without taking full vertical risk."
+        }
+      ]
+    },
     {
       "date": "2026-12-06",
       "label": "6 Dec",
@@ -863,116 +964,6 @@
         {
           "lead": "Watch the second cities.",
           "text": "Porto rehab supply and Algarve consolidation are where value still hides while Lisbon tops every shortlist."
-        }
-      ]
-    },
-    {
-      "date": "2026-11-27",
-      "label": "27 Nov",
-      "title": "Portugal CRE investment tops €2bn in 9 months; CBRE sees a €3bn+ year as hotels lead",
-      "summary": "Commercial real-estate investment hit €1.9–2bn in the first nine months of 2026, and CBRE now forecasts more than €3bn for the full year. Hotels led, drawing €588m — 31% of the total, up 51% — with over 90% of that from foreign capital. Logistics surged 68%, while retail and student housing cooled. International buyers now account for 72% of all deals, up from 62% a year ago. House-price growth is finally easing — up 2.3% in Q3 after quarters of double-digit gains. Net: capital keeps flowing in, but it is turning selective — chasing yield in hotels and logistics while the housing engine downshifts.",
-      "hook": "Foreign capital is powering Portuguese real estate toward a €3bn year.",
-      "sections": [
-        {
-          "label": "🤝 Deals & transactions",
-          "items": [
-            {
-              "headline": "Foreign capital floods Portuguese hotels: €588m in nine months",
-              "url": "https://www.essential-business.pt/2026/11/25/international-capital-accounts-for-more-than-90-of-hotel-investment-up-to-september/",
-              "summary": "Hotel investment reached €588m through September — already above all of 2025's €495m — with international buyers behind more than 90% of it, per Savills. Four assets (Corinthia Lisbon, Penha Longa, InterContinental Porto, Tróia Design) made up 73% of volume across nine deals averaging €65m.",
-              "why": "Hotels are now the single biggest slice of Portuguese commercial investment (31%), and the buyer base is almost entirely offshore — Portugal is a core European hospitality play, but deal sizes are rising out of reach for smaller funds.",
-              "source": "Essential Business / Savills · 25 Nov"
-            },
-            {
-              "headline": "Casas do Barlavento buys PPI Real Estate to deepen its Algarve grip",
-              "url": "https://www.theportugalnews.com/news/2026-11-12/casas-do-barlavento-acquires-ppi-real-estate/1115446",
-              "summary": "The Lagos-founded brokerage (CEO Luís Ledo) acquired PPI Real Estate's office and client portfolio, completed 1 October, extending its reach across Vila do Bispo, Salema and Sagres. The full PPI team is being retained.",
-              "why": "Brokerage consolidation in the fragmented Barlavento points to a maturing, more institutional Algarve distribution layer — the local platform scale that tends to follow rising transaction values.",
-              "source": "The Portugal News · 12 Nov"
-            }
-          ]
-        },
-        {
-          "label": "🏗 Developments & projects",
-          "items": [
-            {
-              "headline": "Sonae Sierra breaks ground on Portugal's largest build-to-rent: 331 homes",
-              "url": "https://www.jornaldenegocios.pt/economia/habitacao/detalhe/sonae-arranca-hoje-no-porto-construcao-do-maior-projeto-nacional-de-arrendamento-acessivel",
-              "summary": "Sonae Sierra and Luso-French Solive laid the first stone in Porto's Campanhã on 24 November for Cartes Living — 331 T0–T3 homes across two buildings, a ~€55m investment. Rents will run €537–€971 under a 10-to-25-year affordable-rent partnership with Câmara do Porto, with delivery by 2029.",
-              "why": "The biggest BTR scheme in the country, structured as a public-private affordable-rent lease — a template for how institutional capital enters Portuguese residential at scale without direct exposure to for-sale price risk.",
-              "source": "Jornal de Negócios · 24 Nov"
-            },
-            {
-              "headline": "Porto gains five new residential rehabilitation projects",
-              "url": "https://www.idealista.pt/news/imobiliario/construcao/2026/11/25/79182-porto-ganha-nova-vida-com-cinco-projetos-de-reabilitacao-residencial",
-              "summary": "Five reabilitação schemes are moving ahead across the city, adding refurbished stock to Porto's historic fabric as developers keep favouring conversion over new-build.",
-              "why": "Scarce central plots and heritage constraints make rehab the main route to new supply in Porto's core — where the conversion pipeline forms is where the next cycle of central value is set.",
-              "source": "idealista · 25 Nov"
-            },
-            {
-              "headline": "Altear brings a new residential 'horizon' to Lisbon's Alta de Lisboa",
-              "url": "https://www.idealista.pt/news/imobiliario/construcao/2026/11/24/79141-altear-ganha-um-novo-horizonte-na-alta-de-lisboa",
-              "summary": "A new residential development, Altear, is rising in Alta de Lisboa, continuing the northward push of the capital's new-build pipeline into its upper reaches.",
-              "why": "Alta de Lisboa is one of the few large regeneration zones left inside the city — launches there set the pricing and density benchmark for mid-market Lisbon housing.",
-              "source": "idealista · 24 Nov"
-            }
-          ]
-        },
-        {
-          "label": "📐 Architecture & design",
-          "items": [
-            {
-              "headline": "3D printing and local materials revive traditional houses near Porto",
-              "url": "https://www.idealista.pt/news/imobiliario/construcao/2026/11/27/79139-impressao-3d-e-materiais-locais-dao-vida-a-casas-tradicionais-no-porto",
-              "summary": "A project pairs 3D printing with local materials to build traditional-style houses, signalling lower-cost, lower-carbon construction methods taking root in northern Portugal.",
-              "why": "Construction cost and labour scarcity are the binding constraints on Portuguese development margins — additive methods that cut both could reshape feasibility on marginal sites.",
-              "source": "idealista · 27 Nov"
-            },
-            {
-              "headline": "Four Portuguese projects reach the Dezeen Awards 2026 shortlist",
-              "url": "https://espacodearquitetura.com/noticias/quatro-projectos-portugueses-na-shortlist-dos-dezeen-awards-2026/",
-              "summary": "Four Portuguese projects made the Dezeen Awards 2026 architecture shortlist — the latest in a strong awards season that also saw Portuguese entries at the EU Mies van der Rohe prize and the Architecture MasterPrize.",
-              "why": "Design reputation is a soft but real driver of foreign demand and premium pricing — Portugal's steady awards presence reinforces the brand that underpins its residential and hospitality values.",
-              "source": "Espaço de Arquitetura · Nov"
-            }
-          ]
-        },
-        {
-          "label": "📈 Market & macro",
-          "items": [
-            {
-              "headline": "Portugal's commercial property investment heads for a €3bn+ year",
-              "url": "https://www.theportugalnews.com/news/2026-11-12/portugal-commercial-property-investment-reaches-19-billion/1115343",
-              "summary": "Investment reached €1.9bn in nine months per Savills (+3%), or €2bn per CBRE (+6%), across 75 deals up 36% year-on-year; CBRE forecasts over €3bn for 2026. International buyers took 72%, led by Spain, the UK, France and the US, and a €180m share deal for Arrábida and Gaia Shopping ranked among the quarter's largest.",
-              "why": "The headline masks a rotation — hotels (+51%) and logistics (+68%) are pulling capital while retail (−18%) and living (−58%) cool, a map of where institutional conviction actually sits.",
-              "source": "The Portugal News / Savills / CBRE · 12 Nov"
-            },
-            {
-              "headline": "House-price growth cools to 2.3% in Q3 — but still +14.5% on the year",
-              "url": "https://www.essential-business.pt/2026/10/15/portugals-property-market-prices-keep-rising-as-growth-begins-to-cool/",
-              "summary": "Confidencial Imobiliário's index rose 2.3% quarter-on-quarter in Q3, down from 3.5% in Q2 and 6.0% a year earlier; annual growth eased to 14.5% from 21.7%. Listings keep shrinking (−4% nationally, Porto district −21%), and Porto asking prices hit a median €4,346/m².",
-              "why": "Decelerating prices plus tightening supply is the classic late-cycle squeeze — rents and yields, not capital gains, become the return driver, favouring income strategies over flip plays.",
-              "source": "Essential Business / Confidencial Imobiliário · 15 Oct"
-            }
-          ]
-        }
-      ],
-      "readForFund": [
-        {
-          "lead": "Underwrite income, not appreciation.",
-          "text": "With price growth halving to 14.5% and listings scarce, yield and rent growth now matter more than capital gains."
-        },
-        {
-          "lead": "Follow the rotation.",
-          "text": "Hotels (+51%) and logistics (+68%) are absorbing capital while retail and student housing retreat — conviction, not the headline total, is in those two sectors."
-        },
-        {
-          "lead": "Affordable-rent PPPs are a real entry point.",
-          "text": "Sonae's €55m Campanhã BTR shows how institutional money can access Portuguese residential at scale through municipal lease structures."
-        },
-        {
-          "lead": "Foreign capital is the market.",
-          "text": "At 72% of all deals and 90%+ of hotels, offshore buyers set pricing — a tailwind for well-structured vehicles, but a crowded field at the larger end."
         }
       ]
     }
