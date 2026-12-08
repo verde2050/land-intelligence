@@ -1,6 +1,133 @@
 {
-  "updated": "2026-12-07",
+  "updated": "2026-12-08",
   "editions": [
+    {
+      "date": "2026-12-08",
+      "label": "08 Dec",
+      "title": "Explorer swoops on €700–800M Discovery tourism fund — 40+ hotels, Six Senses Douro in play",
+      "hook": "Portugal's biggest tourism-property fund is changing hands.",
+      "summary": "Explorer Investments has notified the Competition Authority of its purchase of the Discovery Portugal Real Estate Fund — a portfolio of more than 40 tourism assets valued at €700–800 million. The fund holds trophy names including Six Senses Douro Valley, Eden Resort and Hotel da Praia Verde, with a syndicate of Portuguese banks as the selling shareholders. It lands as hotel investment hits €588 million in nine months — already above all of 2025 — on more than 90% foreign capital. Developers kept building: JOM committed €60 million to 221 homes across four cities, with new residential and logistics schemes breaking cover from Leça to Aveiras de Cima. House prices rose 13% year-on-year even as sales fell, underlining a supply problem Portugal will carry to MIPIM with a record delegation. Net: capital is deep and hunting scale — the constraint is product, not demand.",
+      "sections": [
+        {
+          "label": "🤝 Deals & transactions",
+          "items": [
+            {
+              "headline": "Explorer buys Portugal's biggest tourism-property fund",
+              "url": "https://www.idealista.pt/news/financas/investimentos/2026/12/07/79428-explorer-notifica-adc-da-compra-de-portefolio-de-ativos-a-discovery",
+              "summary": "Explorer Investments has filed with the Competition Authority to acquire the Discovery Portugal Real Estate Fund — 40-plus hotels, resorts and golf assets (Six Senses Douro Valley, Eden Resort, Hotel da Praia Verde) — from a group of banks including BCP, CGD and Novobanco. Price is put at €700–800 million.",
+              "why": "One of the decade's largest Portuguese hospitality trades — a benchmark for trophy-asset pricing and proof that banks are offloading real estate to a domestic buyer with firepower.",
+              "source": "idealista · 7 Dec"
+            },
+            {
+              "headline": "Sale-and-lease double deal revives Palmela industrial site",
+              "url": "https://www.idealista.pt/news/financas/negocios/2026/12/07/79386-venda-e-arrendamento-relampago-dao-vida-a-imovel-na-autoeuropa",
+              "summary": "An industrial property beside the Autoeuropa (VW) plant in Palmela changed owner and was let almost immediately in a back-to-back transaction, putting an idle asset straight back into production use.",
+              "why": "Logistics and light-industrial around Setúbal's auto cluster is tight — pre-let exits like this are exactly the risk-off pattern institutional capital rewards.",
+              "source": "idealista · 7 Dec"
+            }
+          ]
+        },
+        {
+          "label": "🏗 Developments & projects",
+          "items": [
+            {
+              "headline": "JOM pours €60M into 221 apartments in four cities",
+              "url": "https://www.diarioimobiliario.pt/JOM-Investimentos-aplica-mais-de-60-milhoes-de-euros-na-construcao-de-221-apartamentos",
+              "summary": "JOM Investimentos is building 221 units (~30,000 m²) across Penafiel (100), Aveiro (49), Porto (57, by the Asprela/São João hub) and Portimão (15), all under construction. A further 304 homes are in licensing in Águeda and Guimarães — a 525-unit pipeline.",
+              "why": "A home-grown promoter scaling mid-market supply in secondary cities — the exact product the market is short of, and where land still pencils.",
+              "source": "Diário Imobiliário / idealista · 7 Dec"
+            },
+            {
+              "headline": "Villas Lezza opens a new residential chapter on the Rio Leça",
+              "url": "https://www.idealista.pt/news/imobiliario/construcao/2026/12/07/79413-ha-um-novo-capitulo-residencial-a-escrever-se-junto-ao-rio-leca",
+              "summary": "A new residential scheme is rising beside the Rio Leça in Matosinhos, pitched on riverside nature within reach of the city — part of greater Porto's steady northward residential push.",
+              "why": "Leça and Matosinhos keep absorbing Porto demand that can't find product in the core — a reminder that the growth corridor is widening, not just rising in price.",
+              "source": "idealista · 7 Dec"
+            },
+            {
+              "headline": "Aveiras de Cima adds two lots to a 2027 logistics hub",
+              "url": "https://www.idealista.pt/news/imobiliario/escritorios/2026/12/04/79376-aveiras-de-cima-recebe-novo-hub-empresarial-e-logistico-em-2027",
+              "summary": "The Azambuja logistics corridor gains two new lots for a business-and-logistics hub slated to open in 2027, extending one of the country's prime distribution clusters on the A1.",
+              "why": "Azambuja is Lisbon's logistics overflow valve — new speculative supply here signals confidence in sustained occupier demand and rent growth.",
+              "source": "idealista · 4 Dec"
+            }
+          ]
+        },
+        {
+          "label": "👥 People & moves",
+          "items": [
+            {
+              "headline": "Portugal heads to MIPIM 2027 with a record delegation",
+              "url": "https://www.essential-business.pt/2026/12/04/portugal-heads-to-mipim-2027-with-a-record-delegation-and-a-housing-challenge/",
+              "summary": "Around 85 municipalities (up from 60) plus ~100 companies will take Portugal to Cannes in March. APPII chief Manuel Maria Gonçalves set the frame bluntly: a 300,000-home shortfall, ~20 new homes per 1,000 people a year versus ~50 across the EU — \"we just didn't build.\"",
+              "why": "The industry is marketing Portugal to global capital on a supply story — land with licensing in place, PPPs and surface rights are the deal structures to watch next.",
+              "source": "Essential Business · 4 Dec"
+            }
+          ]
+        },
+        {
+          "label": "📐 Architecture & design",
+          "items": [
+            {
+              "headline": "Lisbon Triennale: 16 ateliers rethink the contemporary house",
+              "url": "https://urbana.com.pt/2026/11/trienal-de-lisboa-reune-16-ateliers-numa-reflexao-sobre-a-casa-contemporanea/",
+              "summary": "\"Manobras de Aproximação\", curated by Francisco Moura Veiga, puts 16 Portuguese studios to work on how to design a good house now — under cost, climate and material pressure. Running at the Trienal's Polo Cultural through 2 March 2027.",
+              "why": "The design conversation is converging on buildable, lower-cost housing — the same brief developers and the state are chasing commercially.",
+              "source": "Urbana · Nov"
+            }
+          ]
+        },
+        {
+          "label": "⚖ Rules & regulation",
+          "items": [
+            {
+              "headline": "\"Construir Portugal\": 6% VAT on housing construction takes hold",
+              "url": "https://www.comparaja.pt/credito-habitacao/artigos/decreto-lei-97-2026-construir-portugal-reforma-fiscal-habitacao",
+              "summary": "Decreto-Lei 97/2026 cuts VAT on building and rehabilitating housing from 23% to 6% where the sale price is ≤€648,000 or rent ≤€2,300/month, adds IRS deductions for tenants and a capital-gains exemption for below-median rents — the fiscal spine of the 2027 pipeline.",
+              "why": "A ~17-point VAT swing on construction costs reshapes feasibility — model your development margins on the 6% rate, not the old 23%.",
+              "source": "ComparaJá · Nov"
+            }
+          ]
+        },
+        {
+          "label": "📈 Market & macro",
+          "items": [
+            {
+              "headline": "Hotel investment hits €588M in nine months — above all of 2025",
+              "url": "https://www.theportugalnews.com/news/2026-12-03/portugal-hotel-investment-exceeds-2025-total/1125911",
+              "summary": "Savills counts €588M of hotel deals through September, already beating full-year 2025. Over 90% is foreign capital (British investors €405M since 2025); Greater Lisbon took 53%, with four deals — Corinthia, Penha Longa, InterContinental Porto, Tróia Design — making up ~73%.",
+              "why": "Appetite is concentrating in large, trophy tickets — the same dynamic behind the Discovery trade. Scale is where the bids are.",
+              "source": "Savills via The Portugal News · 3 Dec"
+            },
+            {
+              "headline": "House prices up 13% year-on-year as sales keep falling",
+              "url": "https://jornaleconomico.sapo.pt/noticias/precos-das-casas-subiram-13-no-terceiro-trimestre-apesar-de-menos-vendas/",
+              "summary": "JLL puts the national average at €3,416/m², +13.1% y/y, while transactions fell 12.5% to ~36,000. Lisbon ran €5,963/m² (+7.4%) and Porto €4,382/m² (+14.7%) over nine months — prices rising on scarcity, not volume.",
+              "why": "Fewer deals but higher prices is a supply signal, not a demand one — the thesis for building, and for the 6% VAT regime above.",
+              "source": "JLL via Jornal Económico · 10 Nov"
+            }
+          ]
+        }
+      ],
+      "readForFund": [
+        {
+          "lead": "Capital wants scale.",
+          "text": "Discovery (€700–800M) and €588M of hotel deals say the bids are for big, trophy tickets — aggregation beats single-asset discovery."
+        },
+        {
+          "lead": "The gap is product, not demand.",
+          "text": "+13% prices on 12% fewer sales is textbook undersupply — the case for development, not just holding."
+        },
+        {
+          "lead": "Tax reshapes the pro forma.",
+          "text": "6% VAT on build costs can swing a marginal mid-market scheme to viable — re-underwrite the pipeline on the new rate."
+        },
+        {
+          "lead": "Follow the corridors.",
+          "text": "Leça, Penafiel, Aveiras — value is migrating to where land still pencils and occupier demand is spilling out of the cores."
+        }
+      ]
+    },
     {
       "date": "2026-12-07",
       "label": "7 Dec",
@@ -851,119 +978,6 @@
         {
           "lead": "Follow the affordable buyer.",
           "text": "Demand is concentrating below €300k — product priced to what mortgages allow will clear; prime relies on a shrinking, mostly foreign pool."
-        }
-      ]
-    },
-    {
-      "date": "2026-11-28",
-      "label": "28 Nov",
-      "title": "Ortega family buys Zara's Rossio flagship for €100.7M — Portugal's biggest-ever street deal",
-      "summary": "The Ortega family has bought the Zara flagship on Lisbon's Rossio — a 9,700 sqm, eight-storey block — in what CBRE calls the largest high-street retail deal ever done in Portugal, reported at around €100.7 million. The seller was a Square Asset Management fund, and Zara stays on as anchor tenant. It lands in a week where commercial investment topped €1.9 billion over nine months, with hotels and retail leading and international buyers now 72% of volume. Dubai luxury promoter Lamar Development chose the same week to enter Portugal, buying Casa Valmor in Lisbon. And with the 2027 State Budget approved, landlords are recalculating around IMI, IMT and rental tax. Net: trophy capital is crowding into Portuguese streets and hotels — the cheapest edge left is underwriting, not discovery.",
-      "hook": "Amancio Ortega's family office just set a Portuguese retail record.",
-      "sections": [
-        {
-          "label": "🤝 Deals & transactions",
-          "items": [
-            {
-              "headline": "Ortega family buys Zara's Rossio flagship — Portugal's biggest-ever street deal",
-              "url": "https://jornaleconomico.sapo.pt/noticias/maior-negocio-de-comercio-de-rua-em-portugal-envolve-edificio-da-zara-no-rossio-comprado-pela-familia-ortega/",
-              "summary": "The 9,700 sqm block that houses Zara's main Portuguese store since 2024 was sold by a Square Asset Management vehicle, with CBRE advising; Eco reports a price near €100.7 million. CBRE says no comparable street-retail asset exists in the country by size or value.",
-              "why": "A global family office paying record money for Lisbon street retail signals that prime Portuguese commercial yields are compressing toward core-European levels.",
-              "source": "Jornal Económico · 25 Nov"
-            },
-            {
-              "headline": "Dubai luxury developer Lamar lands in Portugal via Casa Valmor",
-              "url": "https://www.idealista.pt/news/financas/investimentos/2026/11/27/79262-promotora-lamar-development-aterra-em-portugal-com-compra-da-casa-valmor",
-              "summary": "Lamar Development, the Dubai-based luxury promoter already building villa schemes in Spain, makes its Portuguese debut with the acquisition of Casa Valmor in Lisbon — its first project in the market.",
-              "why": "Gulf luxury capital entering at the top of the cycle intensifies competition for trophy Lisbon assets and nudges land values higher.",
-              "source": "idealista/news · 27 Nov"
-            }
-          ]
-        },
-        {
-          "label": "🏗 Developments & projects",
-          "items": [
-            {
-              "headline": "Porto's historic core gains five new residential rehab projects",
-              "url": "https://www.idealista.pt/news/imobiliario/construcao/2026/11/25/79182-porto-ganha-nova-vida-com-cinco-projetos-de-reabilitacao-residencial",
-              "summary": "Five rehabilitation schemes are adding new homes to Porto's historic centre, continuing the city's shift from tourism-led conversions toward residential supply in heritage buildings.",
-              "why": "Heritage rehab is where Porto's remaining value sits — but licensing and build-cost discipline decide whether these pencil.",
-              "source": "idealista/news · 25 Nov"
-            }
-          ]
-        },
-        {
-          "label": "👥 People & moves",
-          "items": [
-            {
-              "headline": "Casas do Barlavento absorbs PPI Real Estate's Algarve team",
-              "url": "https://www.theportugalnews.com/news/2026-11-12/casas-do-barlavento-acquires-ppi-real-estate/1115446",
-              "summary": "The Lagos-founded agency, led by Luís Ledo, has taken over PPI's office and client portfolio, extending its reach across the western Algarve from Portimão to Sagres with a new office near Santo António golf.",
-              "why": "Agency consolidation in the Algarve is a leading indicator of where transaction volume — and local market intelligence — is concentrating.",
-              "source": "The Portugal News · 12 Nov"
-            }
-          ]
-        },
-        {
-          "label": "📐 Architecture & design",
-          "items": [
-            {
-              "headline": "Portugal joins the global rise of branded residences",
-              "url": "https://www.idealista.pt/news/imobiliario/habitacao/2026/11/27/79231-branded-residences-ganham-forca-e-portugal-acompanha-a-tendencia",
-              "summary": "Hotel- and fashion-branded homes are multiplying worldwide, and Portugal is now firmly on the map — design, service and a marquee name increasingly built into high-end schemes from Lisbon to the Algarve.",
-              "why": "A brand can add a 20–30% price premium — but only where the architecture and operator genuinely deliver, raising the bar on design spend.",
-              "source": "idealista/news · 27 Nov"
-            }
-          ]
-        },
-        {
-          "label": "⚖ Rules & regulation",
-          "items": [
-            {
-              "headline": "What the 2027 State Budget changes for landlords and owners",
-              "url": "https://www.idealista.pt/news/imobiliario/habitacao/2026/11/26/79203-habitacao-em-2027-o-que-muda-ou-nao-para-senhorios-e-proprietarios",
-              "summary": "With the Orçamento do Estado 2027 approved, idealista maps what moves and what holds for property owners — the running thread of IMI, IMT and rental-income tax measures, alongside this year's housing package.",
-              "why": "Tax treatment of rental income and transfer duty feeds straight into underwriting — the lines to confirm before any 2027 acquisition model.",
-              "source": "idealista/news · 26 Nov"
-            }
-          ]
-        },
-        {
-          "label": "📈 Market & macro",
-          "items": [
-            {
-              "headline": "Commercial investment tops €1.9B over nine months — hotels lead",
-              "url": "https://www.theportugalnews.com/news/2026-11-12/portugal-commercial-property-investment-reaches-19-billion/1115343",
-              "summary": "Savills puts nine-month commercial volume at €1.9 billion, up 3%, with hotels at €588 million (+51%), logistics up 68% to €248 million, and internationals at 72% of volume; CBRE's count is higher still, near €2 billion and forecasting €3 billion+ for the year.",
-              "why": "Hotels and logistics are absorbing the capital; a fund without exposure to those two is fishing in the most crowded pools.",
-              "source": "The Portugal News (Savills) · 12 Nov"
-            },
-            {
-              "headline": "Lisbon ranks among Europe's top cities to invest in for 2027",
-              "url": "https://www.idealista.pt/news/financas/investimentos/2026/11/25/79199-lisboa-afirma-se-no-radar-dos-investidores-imobiliarios-para-2027",
-              "summary": "Lisbon features among investors' preferred European markets for the year ahead, cited for relative value, demand depth and a maturing institutional pipeline.",
-              "why": "Being on every shortlist pushes prime pricing up — the opportunity is increasingly outside the capital's most-watched postcodes.",
-              "source": "idealista/news · 25 Nov"
-            }
-          ]
-        }
-      ],
-      "readForFund": [
-        {
-          "lead": "Prime is getting priced like core Europe.",
-          "text": "A family-office record on Rossio tells you spread compression is real — stop underwriting to yesterday's exit yields."
-        },
-        {
-          "lead": "Follow the capital, or avoid it.",
-          "text": "Hotels and logistics are where the money is — either compete there with an angle, or hunt the overlooked segments everyone is leaving behind."
-        },
-        {
-          "lead": "Underwriting beats discovery.",
-          "text": "With foreign buyers at 72% of volume, finding the deal is no edge; the edge is the model — tax, licensing and build-cost lines confirmed before you bid."
-        },
-        {
-          "lead": "Watch the second cities.",
-          "text": "Porto rehab supply and Algarve consolidation are where value still hides while Lisbon tops every shortlist."
         }
       ]
     }
