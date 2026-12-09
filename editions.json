@@ -1,6 +1,128 @@
 {
-  "updated": "2026-12-08",
+  "updated": "2026-12-09",
   "editions": [
+    {
+      "date": "2026-12-09",
+      "label": "9 Dec",
+      "title": "Portuguese house prices up 60% in four years as the market splits in two",
+      "summary": "New INE data shows the median price of family housing jumped 60% between 2021 and 2025, to €2,076/m². New rents climbed 47% over the same span, with Lisbon now at €14.62/m². The gap between densely and sparsely populated areas widened from 2.45x to 2.86x — the country is pulling apart, not converging. Capital keeps arriving regardless: hotels alone drew €588M in nine months, already beating all of 2025, inside a commercial market running near €2bn. Yet Portuguese households are stepping back — fewer families say they are ready to buy or build. Net: prices and foreign capital are rising together while domestic demand cools, a widening split between who can transact and who cannot.",
+      "hook": "House prices are up 60% in four years — and the map is splitting in two",
+      "sections": [
+        {
+          "label": "🤝 Deals & transactions",
+          "items": [
+            {
+              "headline": "Explorer files to buy a portfolio of Discovery assets",
+              "url": "https://www.idealista.pt/news/financas/investimentos/2026/12/07/79428-explorer-notifica-adc-da-compra-de-portefolio-de-ativos-a-discovery",
+              "summary": "Private-equity house Explorer Investments has notified the competition authority (AdC) of its acquisition of a portfolio of assets from the Discovery group — another step in the consolidation of Portuguese real-estate platforms into institutional hands.",
+              "why": "Portfolio trades at the fund level are where scale is built — watch what Explorer paid and which assets move, as it resets comps for the next seller.",
+              "source": "idealista · 7 Dec"
+            },
+            {
+              "headline": "Flash sale-and-lease revives an industrial asset by Autoeuropa",
+              "url": "https://www.idealista.pt/news/financas/negocios/2026/12/07/79386-venda-e-arrendamento-relampago-dao-vida-a-imovel-na-autoeuropa",
+              "summary": "A vacant industrial property in the Palmela cluster next to the VW Autoeuropa plant changed hands and found a tenant in rapid succession, putting empty space back into productive use.",
+              "why": "The Setúbal/Palmela axis is Portugal's hottest logistics corridor; quick lease-up on a re-sold box signals tenant demand still outruns Grade-A supply.",
+              "source": "idealista · 7 Dec"
+            },
+            {
+              "headline": "Estarreja retail park sells to a national family office for €3M",
+              "url": "https://www.idealista.pt/news/financas/negocios/2026/12/01/79254-retail-park-em-estarreja-vendido-a-family-office-nacional-por-3-milhoes",
+              "summary": "A five-tenant commercial asset in Estarreja has changed hands, bought by a Portuguese family office for about €3 million — the kind of small, income-producing retail that domestic private capital is hoovering up.",
+              "why": "Family offices are the marginal buyer for sub-€5M yield assets — a liquid exit band for funds recycling smaller tickets out of secondary towns.",
+              "source": "idealista · 1 Dec"
+            }
+          ]
+        },
+        {
+          "label": "🏗 Developments & projects",
+          "items": [
+            {
+              "headline": "JOM commits €60M to four residential projects",
+              "url": "https://www.idealista.pt/news/financas/investimentos/2026/12/07/79423-grupo-portugues-jom-investe-60-milhoes-em-quatro-projetos-residenciais",
+              "summary": "Portuguese group JOM — better known as a furniture retailer — is deepening its property push with a €60 million bet on four new residential schemes, scaling up from its earlier €20M entry in Porto.",
+              "why": "Cash-rich domestic trading groups turning developer is a recurring 2026 theme — more non-traditional capital competing for land and build-cost capacity.",
+              "source": "idealista · 7 Dec"
+            },
+            {
+              "headline": "A new ARY scheme lands in Lisbon's Areeiro",
+              "url": "https://www.idealista.pt/news/imobiliario/construcao/2026/12/01/79174-areeiro-tem-um-novo-empreendimento-para-viver-lisboa-com-mais-conforto",
+              "summary": "Developer ARY is adding a comfort- and sustainability-led residential development to Areeiro, one of central Lisbon's steadier, owner-occupier neighbourhoods rather than a tourist-facing core.",
+              "why": "New supply in mid-tier, lived-in districts is exactly what the demand data calls for — energy-efficient stock here should hold value better than prime speculative product.",
+              "source": "idealista · 1 Dec"
+            }
+          ]
+        },
+        {
+          "label": "👥 People & moves",
+          "items": [
+            {
+              "headline": "Savills names Alejandro Campoy CEO for Iberia",
+              "url": "https://executivedigest.sapo.pt/savills-nomeia-alejandro-campoy-novo-ceo-para-portugal-e-espanha-a-partir-de-2027/",
+              "summary": "From 1 January 2027, Alejandro Campoy takes over as CEO of Savills Iberia, running Portugal and Spain, as Jaime Pascual-Sanchiz moves up to lead Savills Continental Europe and stays on as Iberian executive chairman.",
+              "why": "The big agencies run Iberia as one desk — who sits atop Savills shapes which Portuguese deals get brought to market and to whom.",
+              "source": "Executive Digest · 10 Nov"
+            }
+          ]
+        },
+        {
+          "label": "⚖ Rules & regulation",
+          "items": [
+            {
+              "headline": "The 6% VAT lever inside 'Construir Portugal'",
+              "url": "https://www.comparaja.pt/credito-habitacao/artigos/decreto-lei-97-2026-construir-portugal-reforma-fiscal-habitacao",
+              "summary": "Under Decreto-Lei 97/2026, VAT on the construction and rehabilitation of housing drops from 23% to 6% where the sale price is up to €648,000 or monthly rent is up to €2,300 — alongside IRS/IRC exemptions for below-median rents and reinvested gains. Confirm the live wording in the Diário da República before relying on it.",
+              "why": "A 17-point VAT cut on build cost is a direct margin tailwind for build-to-rent and moderate-price product — structure schemes to fit the caps and the economics shift.",
+              "source": "ComparaJá · DL 97/2026"
+            }
+          ]
+        },
+        {
+          "label": "📈 Market & macro",
+          "items": [
+            {
+              "headline": "INE: house prices up 60% in four years, regional gap widening",
+              "url": "https://noticias-oeiras.pt/2026/12/06/precos-das-casas-em-portugal-subiram-60-em-quatro-anos-e-diferencas-entre-territorios-agravaram-se/",
+              "summary": "Median family-housing prices rose from €1,297 to €2,076/m² between 2021 and 2025 (+60%), new rents 47%, and Setúbal led city gains at +78%. The dense-to-sparse price ratio widened to 2.86x — wealth concentrating where the jobs are.",
+              "why": "National averages hide the trade — the widening territorial spread is where entry basis and exit liquidity actually diverge for a fund.",
+              "source": "INE / Notícias de Oeiras · 6 Dec"
+            },
+            {
+              "headline": "Hotels draw €588M in nine months — beating all of 2025",
+              "url": "https://www.theportugalnews.com/news/2026-12-03/portugal-hotel-investment-exceeds-2025-total/1125911",
+              "summary": "Savills counts €588M of hotel investment in the first nine months, already above the full 2025 total, with foreign capital more than 90% of it and British buyers leading. Greater Lisbon took 53%; Tróia-Comporta pulled €150M.",
+              "why": "Hospitality is now ~31% of commercial volume — the clearest proof that institutional money still underwrites Portuguese tourism cash flows.",
+              "source": "Savills / The Portugal News · 3 Dec"
+            },
+            {
+              "headline": "Portuguese families are pulling back from buying or building",
+              "url": "https://www.idealista.pt/news/imobiliario/habitacao/2026/12/02/79330-familias-estao-menos-disponiveis-para-comprar-ou-construir-casa",
+              "summary": "Fresh sentiment data shows households are less willing to buy or build a home, as affordability and rate caution bite — even while prices and foreign capital keep climbing.",
+              "why": "Softening domestic end-demand tilts the risk toward product priced for international buyers — and raises exposure to any reversal in foreign flows.",
+              "source": "idealista · 2 Dec"
+            }
+          ]
+        }
+      ],
+      "readForFund": [
+        {
+          "lead": "Underwrite the split, not the average.",
+          "text": "\"+60%\" hides a map splitting in two; the 2.86x dense-to-sparse spread is where mispricing and basis actually live."
+        },
+        {
+          "lead": "Follow the capital that's still moving.",
+          "text": "Hotels and logistics are up while offices and living cool — sector selection matters more than \"Portugal\" as a single trade."
+        },
+        {
+          "lead": "Domestic demand is the swing factor.",
+          "text": "Families pulling back means more product priced for international capital — and more exposure if those flows turn."
+        },
+        {
+          "lead": "The 6% VAT cut changes the math.",
+          "text": "Build-to-rent and moderate-price schemes that fit the price/rent caps get a real margin tailwind — structure to qualify."
+        }
+      ]
+    },
     {
       "date": "2026-12-08",
       "label": "08 Dec",
@@ -896,88 +1018,6 @@
         {
           "lead": "Hunt the next prime.",
           "text": "The Sotavento-vs-Comporta debate is a reminder that the real upside is positioning in emerging corridors before the luxury map catches up."
-        }
-      ]
-    },
-    {
-      "date": "2026-11-29",
-      "label": "29 Nov",
-      "title": "Explorer buys the €800M Discovery tourism fund — 40+ hotels and resorts change hands",
-      "summary": "A consortium of Portuguese banks has agreed to sell the Discovery Portugal Real Estate Fund — a portfolio of more than 40 tourism assets — to private-equity house Explorer Investments, in a deal reported at around €800 million. The portfolio spans hotels, golf and resort developments, including Six Senses Douro Valley, Praia Verde and Eden Resort. Sellers include Millennium BCP, Caixa Geral de Depósitos, Novobanco and Montepio, finally exiting positions inherited from the last crisis; the deal still needs competition clearance. It is the clearest sign yet that institutional capital is rotating hard into Portuguese hospitality. The same week, Fortitude Capital unveiled a 202MW AI data-centre campus in Sines, and Brussels flagged Portuguese housing as the EU's most overvalued. Net: the smart money is buying operating income — hotels, resorts and digital infrastructure — while the housing market draws warnings, not bidders.",
-      "hook": "The banks are cashing out of Portuguese tourism — and Explorer is buying the lot.",
-      "sections": [
-        {
-          "label": "🤝 Deals & transactions",
-          "items": [
-            {
-              "headline": "Banks sell the €800M Discovery tourism fund to Explorer",
-              "url": "https://www.essential-business.pt/2026/11/27/banks-agree-e800-million-discovery-tourism-assets-deal/",
-              "summary": "A bank consortium has agreed to sell the Discovery Portugal Real Estate Fund — 40-plus hotels, golf and resort assets including Six Senses Douro Valley and Eden Resort — to Explorer Investments, in a transaction reported at around €800 million and now awaiting competition clearance.",
-              "why": "One buyer is absorbing a decade's worth of bank-held tourism exposure in a single move — a marker for how aggressively institutional capital now prices Portuguese hospitality, and a reset point for resort and hotel yields.",
-              "source": "Essential Business / Jornal Económico · 27 Nov"
-            }
-          ]
-        },
-        {
-          "label": "🏗 Developments & projects",
-          "items": [
-            {
-              "headline": "Fortitude Capital plans a 202MW AI data-centre campus in Sines",
-              "url": "https://www.datacenterdynamics.com/en/news/fortitude-capital-plans-a-202-mw-ai-campus-in-sines/",
-              "summary": "Portuguese firm Fortitude Capital is developing \"Hermes\", a greenfield 202MW campus for AI and high-performance computing in the Sines industrial zone (ZILS) — taking a slot freed up after Iberdrola dropped a green-ammonia project on the site. It sits alongside Start Campus's up-to-1.2GW development, cementing Sines as Portugal's data-centre cluster.",
-              "why": "Digital infrastructure is now the biggest single driver of industrial land demand in Portugal — power, connectivity and permitting are the scarce inputs that reprice well-located sites far above traditional logistics.",
-              "source": "DataCenterDynamics · 26 Nov"
-            }
-          ]
-        },
-        {
-          "label": "📐 Architecture & design",
-          "items": [
-            {
-              "headline": "A Douro winery wins global Architectural Design of the Year",
-              "url": "https://archinect.com/news/bustler/11224/portugal-winery-and-toronto-house-restoration-among-winners-at-built-design-awards-2026",
-              "summary": "Quinta de Adorigo, a terraced winery in Tabuaço designed by Atelier Sérgio Rebelo to run winemaking by gravity down the slope, was named Architectural Design of the Year at the Built Design Awards 2026, chosen from more than 800 submissions worldwide.",
-              "why": "Wine tourism keeps turning Douro estates into trophy, revenue-generating architecture — a reminder that design-led agritourism is one of Portugal's most defensible niches for patient, experience-driven capital.",
-              "source": "Bustler / Built Design Awards · 27 Nov"
-            }
-          ]
-        },
-        {
-          "label": "📈 Market & macro",
-          "items": [
-            {
-              "headline": "Brussels flags Portuguese housing as the EU's most overvalued",
-              "url": "https://www.idealista.pt/news/imobiliario/habitacao/2026/11/26/79216-casas-caras-em-portugal-precos-sobrevalorizados-em-35-estima-bruxelas",
-              "summary": "The European Commission's autumn assessment again singles out Portugal for stretched house prices — its models put values among the most overvalued in the EU, on the order of 35% above fundamentals — while warning that mortgage credit is accelerating again.",
-              "why": "An official overvaluation flag shapes the rate and macroprudential backdrop lenders and regulators work from — underwrite residential to income and replacement cost, not to another leg of price growth.",
-              "source": "idealista · 24–26 Nov"
-            },
-            {
-              "headline": "Buyer demand is concentrating where homes cost under €300k",
-              "url": "https://www.idealista.pt/news/imobiliario/habitacao/2026/11/26/79097-comprar-casa-procura-volta-se-para-concelhos-abaixo-de-300-mil-euros",
-              "summary": "With affordability stretched, idealista data show house-hunting demand increasingly clustering in municipalities where asking prices sit below €300,000, as buyers priced out of Lisbon and Porto push into cheaper concelhos.",
-              "why": "The volume is migrating to the mid-market and the periphery — for developers, the deliverable buyers can actually finance is sub-€300k product, not more prime stock.",
-              "source": "idealista · 26 Nov"
-            }
-          ]
-        }
-      ],
-      "readForFund": [
-        {
-          "lead": "Buy income, not stories.",
-          "text": "The €800M Discovery sale shows exit liquidity exists for hospitality at scale — operating cash flow, not land banking, is what large capital will pay up for."
-        },
-        {
-          "lead": "Sines is the new industrial trade.",
-          "text": "Data-centre demand is repricing power-rich, well-connected land — the edge is securing grid capacity and permits before the asset exists."
-        },
-        {
-          "lead": "Underwrite to the warning.",
-          "text": "With Brussels calling Portuguese homes the EU's most overvalued, residential models should assume flat-to-soft prices and lean on rent and yield."
-        },
-        {
-          "lead": "Follow the affordable buyer.",
-          "text": "Demand is concentrating below €300k — product priced to what mortgages allow will clear; prime relies on a shrinking, mostly foreign pool."
         }
       ]
     }
