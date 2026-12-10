@@ -1,6 +1,126 @@
 {
-  "updated": "2026-12-09",
+  "updated": "2026-12-10",
   "editions": [
+    {
+      "date": "2026-12-10",
+      "label": "10 Dec",
+      "title": "Explorer clears regulator on ~€800M Discovery hotel fund — 40+ hotels, Six Senses Douro change hands",
+      "summary": "Explorer Investments has notified the competition regulator of its move to buy the Discovery tourism portfolio — more than 40 hotels, including the Six Senses Douro Valley — in a deal the market values near €800 million. The sellers are a syndicate of banks (BCP, CGD, Novobanco and others) that have held the fund since 2012. It is the largest hospitality real-estate transaction Portugal has seen in years, and it signals that bank-held legacy property books are finally clearing. Meanwhile domestic capital is busy: JOM committed €60M to 525 homes and Vizta launched a €40M scheme in Lisbon's Areeiro. And the macro picture softened — house-price growth cooled to 16.5% year-on-year as rents dipped. Net: liquidity is deep, but the big money is rotating out of banks' hands and into hotels.",
+      "hook": "Portugal's biggest hospitality portfolio just cleared its first regulatory gate",
+      "sections": [
+        {
+          "label": "🤝 Deals & transactions",
+          "items": [
+            {
+              "headline": "Explorer files with AdC to buy the ~€800M Discovery hotel fund",
+              "url": "https://www.idealista.pt/news/financas/investimentos/2026/12/07/79428-explorer-notifica-adc-da-compra-de-portefolio-de-ativos-a-discovery",
+              "summary": "Explorer Investments has formally notified the competition authority of its purchase of the Discovery Portugal Real Estate Fund — 40-plus hotel assets (Six Senses Douro Valley, Eden Resort, Hotel da Praia Verde), golf courses and tourism projects — from a bank syndicate (BCP, CGD, Novobanco, Oitante, Montepio and others) that has held it since 2012. The NAV is put at €800M–€1bn; Explorer plans to onward-sell development-stage assets after close.",
+              "why": "The largest hospitality trade in years, and proof that banks' legacy property books are finally moving — expect repriced assets and a wave of secondary stock to follow.",
+              "source": "idealista · 7 Dec"
+            },
+            {
+              "headline": "JOM commits €60M to four residential projects, 525 homes in pipeline",
+              "url": "https://www.idealista.pt/news/financas/investimentos/2026/12/07/79423-grupo-portugues-jom-investe-60-milhoes-em-quatro-projetos-residenciais",
+              "summary": "The Guimarães-born group is building 221 apartments across four schemes now under construction — Penafiel (100), Porto's Asprela (57), Aveiro (49) and Portimão (15) — some 30,000 m². A further 304 units are in licensing in Águeda and Guimarães, taking the near-term pipeline to 525 homes.",
+              "why": "Domestic developers are chasing mid-market volume outside the Lisbon/Porto cores — the secondary cities are where new supply (and relative affordability) is actually being delivered.",
+              "source": "idealista · 7 Dec"
+            }
+          ]
+        },
+        {
+          "label": "🏗 Developments & projects",
+          "items": [
+            {
+              "headline": "Vizta launches ARY, an €40M, 84-unit scheme in Lisbon's Areeiro",
+              "url": "https://www.idealista.pt/news/imobiliario/construcao/2026/12/01/79174-areeiro-tem-um-novo-empreendimento-para-viver-lisboa-com-mais-conforto",
+              "summary": "Developer Vizta's ARY (by AQA Arquitetos) brings 84 apartments, T0–T4, priced €415k–€927k, with A/A+ energy targets, PV panels and EV pre-installation. Completion is slated for the first half of 2029.",
+              "why": "Prime-adjacent Lisbon still prices new resi at €7k–€10k/m²; the 2029 delivery shows how long the build-out runway is for anything launched today.",
+              "source": "idealista · 1 Dec"
+            }
+          ]
+        },
+        {
+          "label": "👥 People & moves",
+          "items": [
+            {
+              "headline": "Savills merges Iberia; Alejandro Campoy named CEO from January 2027",
+              "url": "https://executivedigest.sapo.pt/savills-nomeia-alejandro-campoy-novo-ceo-para-portugal-e-espanha-a-partir-de-2027/",
+              "summary": "Savills is folding its Portuguese and Spanish operations into a single \"Savills Iberia,\" with Alejandro Campoy as CEO from 1 January 2027. Jaime Pascual-Sanchiz steps up to run Savills Continental Europe and becomes Iberia executive chairman.",
+              "why": "The big agencies are consolidating Portugal and Spain under one roof — a tell that cross-border Iberian capital flows are being set up to scale in 2027.",
+              "source": "Executive Digest · 10 Nov"
+            }
+          ]
+        },
+        {
+          "label": "📐 Architecture & design",
+          "items": [
+            {
+              "headline": "A 1960s Porto bank HQ completes this month as €8M luxury homes",
+              "url": "https://jornaleconomico.sapo.pt/noticias/antiga-sede-bancaria-na-baixa-do-porto-renasce-como-empreendimento-de-luxo-em-dezembro-com-valor-de-oito-milhoes/",
+              "summary": "Royal Ventures' conversion of the former Banco Borges & Irmão headquarters on Rua Sá da Bandeira — eight apartments plus a let commercial unit, designed by Atelier IN-DETAILS — is due to complete in December 2026. Three units are already sold; the rest run €285k–€1.2M.",
+              "why": "Adaptive reuse of obsolete office/bank stock in Porto's Baixa is one of the cleanest value plays left — heritage shell, prime location, contemporary interiors at a premium.",
+              "source": "Jornal Económico · completes Dec"
+            }
+          ]
+        },
+        {
+          "label": "⚖ Rules & regulation",
+          "items": [
+            {
+              "headline": "2027 budget scraps a landlord tax break as government pushes \"cheaper, faster\" housing",
+              "url": "https://www.idealista.pt/news/imobiliario/habitacao/2026/12/09/79458-oferta-de-casas-continua-sob-pressao-apesar-de-sinais-de-mitigacao",
+              "summary": "In a parliamentary hearing, housing officials defended the OE2027 decision to end a landlord tax benefit, while touting €11bn of public-housing investment to 2030 (90,000 homes), a 49% rise in IHRU rehab spending and a state-guaranteed mortgage scheme for young buyers. Minister Pinto Luz argued constant rule changes \"don't solve the crisis.\"",
+              "why": "Removing the landlord incentive raises the tax drag on buy-to-let yields — underwrite rental assets on the post-benefit net, and watch for stock rotating toward sale rather than lease.",
+              "source": "idealista / Lusa · 9 Dec"
+            }
+          ]
+        },
+        {
+          "label": "📈 Market & macro",
+          "items": [
+            {
+              "headline": "Commercial investment hits €1.9bn in 9M — hotels lead, foreign capital at 72%",
+              "url": "https://www.theportugalnews.com/news/2026-11-12/portugal-commercial-property-investment-reaches-19-billion/1115343",
+              "summary": "Savills puts Jan–Sep commercial RE investment at €1.9bn, up 3% YoY, with Q3 up 38% QoQ. Hotels led at €588M (+51%), logistics jumped 68% to €248M, while offices (−17%) and retail (−18%) slipped. International investors made up 72% of volume, up from 62%.",
+              "why": "The capital stack is tilting hard to hospitality and logistics; the Discovery deal is the headline expression of a trend already visible in the quarterly flows.",
+              "source": "The Portugal News / Savills · 12 Nov"
+            },
+            {
+              "headline": "House-price growth cools to 16.5%; rents edge down",
+              "url": "https://www.idealista.pt/news/imobiliario/habitacao/2026/12/09/79458-oferta-de-casas-continua-sob-pressao-apesar-de-sinais-de-mitigacao",
+              "summary": "INE data cited by the government shows year-on-year house-price growth easing from 18.9% (Q4 2025) to 17.8% then 16.5% (Q2 2026), with rents down roughly 2 points over two years. Officials call the slowdown \"partial and territorial\" — progress, not relief.",
+              "why": "Still double-digit, but decelerating — the era of automatic 15%+ appreciation is thinning, so returns increasingly depend on income and value-add, not the market tide.",
+              "source": "idealista / INE · 9 Dec"
+            },
+            {
+              "headline": "Foreign direct investment climbs to €5.4bn; ~€1bn into property",
+              "url": "https://www.idealista.pt/news/financas/investimentos/2026/11/30/79295-imobiliario-impulsiona-subida-do-investimento-estrangeiro-em-portugal",
+              "summary": "Banco de Portugal data shows FDI inflows rose to ~€5.4bn through Q3 (from ~€4.6bn a year earlier), of which roughly €1bn went into real estate. Spain (+€1.1bn), Luxembourg (+€0.7bn) and the Netherlands (+€0.6bn) drove the gain.",
+              "why": "Dutch and Spanish capital remain the marginal buyers of Portuguese property — the investor base Verde's vehicle is built to serve is still growing.",
+              "source": "idealista / Banco de Portugal · 30 Nov"
+            }
+          ]
+        }
+      ],
+      "readForFund": [
+        {
+          "lead": "The discounts live in banks' books.",
+          "text": "Explorer is buying Discovery below NAV and plans to flip development-stage assets — legacy portfolios are the entry point, not the open market."
+        },
+        {
+          "lead": "Capital chases beds, not just doors.",
+          "text": "Hotels led commercial volume at €588M (+51%) and anchor the biggest deal; hospitality is the deepest liquidity pool right now."
+        },
+        {
+          "lead": "Pencil a flatter price curve.",
+          "text": "At 16.5% and decelerating, underwrite income and value-add rather than betting on the double-digit appreciation of the last three years."
+        },
+        {
+          "lead": "Iberia is one market now.",
+          "text": "Savills' merger and ~€1bn of foreign property FDI say cross-border Iberian capital is organising for a bigger 2027 — position ahead of it."
+        }
+      ]
+    },
     {
       "date": "2026-12-09",
       "label": "9 Dec",
@@ -929,95 +1049,6 @@
         {
           "lead": "Price in policy risk.",
           "text": "A contested rental-law overhaul and loud union pushback mean regulatory downside belongs in every residential model."
-        }
-      ]
-    },
-    {
-      "date": "2026-11-30",
-      "label": "30 Nov",
-      "title": "Alecrim unveils €50M, 66-villa luxury resort in Comporta",
-      "summary": "Portuguese developer Alecrim Real Estate is pouring €50 million into Woods, a 66-villa luxury resort on 34 hectares of Comporta pine forest, operated by Independente Hotels with homes from €770,000. In the Algarve, Margem Cosmopolita launched Marina Grande, 24 serviced villa plots beside Albufeira's marina, while agents now argue the eastern Sotavento rivals Comporta for luxury upside. Operators are circling too: First Class, the Emirates' largest short-let manager — founded by an Esposende engineer — is opening in Lisbon, Porto, Braga and Funchal. But the other Portugal is tightening: rents under €1,000 now exist in just 15 of the 50 most-sought municipalities, pushing families to peripheries that no longer offer an escape. Even Norman Foster used a Lisbon visit to argue governments have grown timid on housing. Net: coastal and tourism capital is surging while affordable supply thins — the two-speed market is widening, not closing.",
-      "hook": "Luxury money floods Portugal's coast while affordable rent disappears.",
-      "sections": [
-        {
-          "label": "🏗 Developments & projects",
-          "items": [
-            {
-              "headline": "Alecrim bets €50M on a 66-villa luxury resort in Comporta",
-              "url": "https://odigital.sapo.pt/comporta-novo-empreendimento-turistico-50-milhoes-euros/",
-              "summary": "Alecrim Real Estate is investing around €50 million in Woods, a tourism scheme of 66 T2–T3 villas (200 beds) across 34 hectares of pine forest near the Comporta and Carvalhal beaches, designed by Atelier Central in structural timber. Independente Hotels will run it as Independente Comporta Woods, with homes from €770,000 and investors Lince Capital and Colbert Capital Partners.",
-              "why": "Comporta stays the magnet for Portugal's branded-resort money — scarce, high-ticket coastal product is where developers and operators still hold pricing power even as the mass market cools.",
-              "source": "odigital · 29 Nov"
-            },
-            {
-              "headline": "Albufeira's marina gains 24 serviced luxury villa plots",
-              "url": "https://postal.pt/algarve/marina-de-albufeira-vai-receber-novo-empreendimento-residencial-com-24-moradias/",
-              "summary": "Algarve developer Margem Cosmopolita launched Marina Grande — 24 fully serviced plots on more than 30,000 m² beside Albufeira's marina, with approved designs for private-pool villas of 180–250 m² on lots of 472–1,378 m². Over €2 million of infrastructure (by MAJA Construções) is already in the ground; the plots now go to builders and investors.",
-              "why": "Selling permitted, serviced land rather than finished homes is a lower-risk way to monetise Algarve demand — and a sign of how much value now sits in entitlement and infrastructure, not just the build.",
-              "source": "Postal · 27 Nov"
-            }
-          ]
-        },
-        {
-          "label": "👥 People & moves",
-          "items": [
-            {
-              "headline": "The Emirates' largest short-let manager lands in Portugal",
-              "url": "https://www.idealista.pt/news/ferias/turismo/2026/11/26/79225-portugues-cria-gigante-do-al-no-dubai-e-expande-negocio-para-portugal",
-              "summary": "First Class Property Management — founded in Dubai by Esposende-born engineer Luís Santos and billed as the UAE's biggest short-stay operator, with 700+ properties across Dubai, Abu Dhabi and Ras Al Khaimah — is launching a management-only, revenue-share operation in Lisbon, Porto, Braga and Funchal.",
-              "why": "A professional AL manager entering four cities points to further institutionalisation of short-stay — higher standards and yields for owners, and sharper competition for local operators.",
-              "source": "idealista · 26 Nov"
-            }
-          ]
-        },
-        {
-          "label": "📐 Architecture & design",
-          "items": [
-            {
-              "headline": "Norman Foster: governments have grown timid on housing",
-              "url": "https://www.idealista.pt/news/imobiliario/internacional/2026/11/27/79248-norman-foster-governos-tomavam-iniciativas-mais-ousadas-na-habitacao",
-              "summary": "In comments carried by idealista, Norman Foster argued that governments once took bolder initiatives on housing than they do today, calling for more ambitious public action on affordability and urban quality.",
-              "why": "When the field's most influential architect frames housing as a failure of public ambition, it strengthens the case for developers and funds that can deliver affordable product at scale where the state won't.",
-              "source": "idealista · 27 Nov"
-            }
-          ]
-        },
-        {
-          "label": "📈 Market & macro",
-          "items": [
-            {
-              "headline": "Sub-€1,000 rents now exist in just 15 of 50 hot markets",
-              "url": "https://www.idealista.pt/news/imobiliario/habitacao/2026/11/30/79122-rendas-abaixo-de-1-000-euros-so-em-15-dos-50-concelhos-mais-procurados",
-              "summary": "Among Portugal's 50 most-sought rental municipalities, only 15 now offer average rents below €1,000 a month — down from 20 earlier in 2026, per idealista. Families are pushing out to peripheral councils but increasingly meet high rents there too.",
-              "why": "The affordability frontier keeps retreating outward — a structural demand signal for mid-market rental product in commuter and second-tier towns, where supply is thinnest.",
-              "source": "idealista · 30 Nov"
-            },
-            {
-              "headline": "Eastern Algarve's Sotavento is tipped to rival Comporta",
-              "url": "https://www.idealista.pt/news/imobiliario/habitacao/2026/11/30/78536-casas-de-luxo-sotavento-tem-o-mesmo-potencial-da-comporta-ou-mais",
-              "summary": "A luxury-market read carried by idealista argues the eastern Algarve (Sotavento) now has \"the same potential as Comporta, or more,\" as high-end buyers and developers look past saturated classic-prime spots for value and space.",
-              "why": "Portugal's luxury map is redrawing — early positioning in emerging prime corridors like the Sotavento is where outsized gains are made before pricing catches up.",
-              "source": "idealista · 30 Nov"
-            }
-          ]
-        }
-      ],
-      "readForFund": [
-        {
-          "lead": "Coastal scarcity still prices.",
-          "text": "Comporta and the Algarve marinas keep pulling high-ticket resort capital — concentrated, permitted, operator-backed product is where pricing power survives the slowdown."
-        },
-        {
-          "lead": "Back the operator, not just the asset.",
-          "text": "A professional short-let manager entering four cities shows AL is institutionalising — owning or partnering the management layer captures yield others leave behind."
-        },
-        {
-          "lead": "Underwrite the squeeze.",
-          "text": "With sub-€1,000 rents now in only 15 of 50 hot markets, mid-market rental in commuter towns is the demand story — model to what households can actually pay."
-        },
-        {
-          "lead": "Hunt the next prime.",
-          "text": "The Sotavento-vs-Comporta debate is a reminder that the real upside is positioning in emerging corridors before the luxury map catches up."
         }
       ]
     }
