@@ -1,6 +1,121 @@
 {
-  "updated": "2026-12-11",
+  "updated": "2026-12-12",
   "editions": [
+    {
+      "date": "2026-12-12",
+      "label": "12 Dec",
+      "title": "Real estate is Portugal's busiest M&A sector as dealmaking cools 26% to €12bn",
+      "summary": "Portuguese M&A cooled to €12 billion through November, down 26% on last year — yet real estate was the single most active sector, with 79 transactions. This week's concrete deals tell the same story. CGD sold 6.7 hectares in Montijo to developers Antrix and Carvoeiro Branco for a new residential scheme, with the Margem Sul flagged as priority territory. Dubai's Lamar Development entered Portugal by buying Lisbon's landmark Casa Valmor, part of a €250M European push. And asking prices hit a new record of €3,273/m², up 6.8% on the year. Net: deal volume is thinning, but the capital that stays is concentrating in bricks — and increasingly in land and the south bank.",
+      "hook": "Capital keeps finding property, even as Portugal's deal machine slows.",
+      "sections": [
+        {
+          "label": "🤝 Deals & transactions",
+          "items": [
+            {
+              "headline": "Dubai's Lamar Development lands in Lisbon with Casa Valmor",
+              "url": "https://www.idealista.pt/news/financas/investimentos/2026/11/27/79262-promotora-lamar-development-aterra-em-portugal-com-compra-da-casa-valmor",
+              "summary": "The design-led developer is making its first move outside Spain, turning the 1911 Prémio Valmor building near Avenida da Liberdade into six full-floor residences. Total investment is put at €15M, with Frederico Valsassina leading the restoration; works start July 2027.",
+              "why": "A new foreign developer paying up for a trophy conversion — inside a €250M European plan — means more bidders chasing scarce prime product in Lisbon.",
+              "source": "idealista · 7 Dec"
+            },
+            {
+              "headline": "TAP joins Fidelidade's forest fund in a €17M capital raise",
+              "url": "https://eco.sapo.pt/2026/12/10/tap-entra-no-fundo-florestal-da-fidelidade-que-aumenta-capital-para-17-milhoes-de-euros",
+              "summary": "A €5M increase lifts the Florestas de Portugal fund from €12M to €17M as the airline comes in alongside Amorim, Jerónimo Martins, Mota-Engil and REN. The Article 9 \"dark green\" vehicle buys only Portuguese woodland, at least half in native species.",
+              "why": "Corporate money flowing into productive land and carbon plays shows the \"real asset\" definition widening past buildings — a signal for anyone underwriting land.",
+              "source": "ECO · 10 Dec"
+            }
+          ]
+        },
+        {
+          "label": "🏗 Developments & projects",
+          "items": [
+            {
+              "headline": "CGD sells 6.7ha in Montijo for a 16,000 m² residential scheme",
+              "url": "https://www.idealista.pt/news/financas/investimentos/2026/12/11/79488-vai-nascer-no-montijo-um-projeto-residencial-com-16-000-m2",
+              "summary": "State bank Caixa Geral de Depósitos has deeded the land to developers Antrix and Carvoeiro Branco, who will build roughly 16,000 m² designed by Nuno Leónidas Arquitetos. Montijo, Barreiro and Moita are named as priority territories for the years ahead.",
+              "why": "A state bank releasing large parcels on the cheaper south bank points to where volume development heads next as Lisbon land gets scarce and dear.",
+              "source": "idealista · 11 Dec"
+            },
+            {
+              "headline": "Pestana breaks ground on a 320-home golf resort in Ferragudo",
+              "url": "https://www.algarvemarafado.com/2026/12/11/conheca-o-milionario-empreendimento-de-luxo-que-o-grupo-pestana-esta-a-construir-no-algarve-com-fotos/",
+              "summary": "Pestana Ferragudo Village Golf & Residences (Lagoa) pairs 320 homes of 84–300 m² — some for sale, some operated by the group — with an 80-room hotel in a restored farmhouse and an 18-hole course already built. First villas and apartments are starting now, the hotel in a year to 18 months.",
+              "why": "Branded resort-residential at scale keeps absorbing Algarve demand; the operate-plus-sell split shows how groups de-risk large schemes.",
+              "source": "Algarve Marafado · 11 Dec"
+            },
+            {
+              "headline": "24 shovel-ready lots come to market by Albufeira's marina",
+              "url": "https://www.idealista.pt/news/imobiliario/construcao/2026/12/02/79266-ha-um-novo-capitulo-residencial-pronto-a-nascer-na-marina-de-albufeira",
+              "summary": "Margem Cosmopolita has assembled 30,000+ m² of land into 24 serviced lots of 472–1,378 m², with €2M+ of infrastructure finished and villa envelopes of 180–250 m² approved. Buyers can take a single plot or build out all 24.",
+              "why": "Fully-serviced, ready-to-build lots are exactly the product land investors flip to builders — a clean read on Algarve land values and demand.",
+              "source": "idealista · 2 Dec"
+            }
+          ]
+        },
+        {
+          "label": "📐 Architecture & design",
+          "items": [
+            {
+              "headline": "Lisbon's Trienal puts 16 studios to work on the \"good house\"",
+              "url": "https://www.idealista.pt/news/imobiliario/habitacao/2026/11/10/78817-trienal-de-lisboa-mostra-16-projetos-para-repensar-a-habitacao",
+              "summary": "\"Manobras de Aproximação\" at the Palácio Sinel de Cordes (to 2 March 2027) sets 16 Portuguese practices — a generation aged roughly 35–40 — the same brief: what makes a good home now, amid scarce materials and social change. Each answer is shown on identical drawings, models and data sheets.",
+              "why": "This is the design language that will shape saleable, buildable product this decade — worth tracking for anyone briefing architects.",
+              "source": "idealista / Lusa · 4 Dec"
+            }
+          ]
+        },
+        {
+          "label": "⚖ Rules & regulation",
+          "items": [
+            {
+              "headline": "The short-let clock runs out on 31 December",
+              "url": "https://www.idealista.pt/news/imobiliario/habitacao/2026/07/31/76846-autarquias-podem-regulamentar-alojamento-local-ate-final-do-ano",
+              "summary": "Under Decree-Law 151/2026, councils that had 1,000+ Alojamento Local registrations by end-2025 have until 31 December 2026 to adopt or amend their own AL rules — and any registration freeze can run only until then. Big-city regimes could therefore shift within weeks.",
+              "why": "New caps or green lights across major councils land imminently — underwrite short-let-oriented buys and conversions on the post-rule regime, not today's.",
+              "source": "idealista · DL 151/2026"
+            }
+          ]
+        },
+        {
+          "label": "📈 Market & macro",
+          "items": [
+            {
+              "headline": "Asking prices hit a record €3,273/m², up 6.8% on the year",
+              "url": "https://www.diarioimobiliario.pt/Precos-das-casas-sobem-6-8-em-novembro-e-atingem-novo-maximo-diz-idealista",
+              "summary": "idealista's November index shows a new national high, with the sharpest annual gains inland and in the Algarve: Vila Real (+21.5%), Beja (+16.9%), Leiria (+14.8%), Faro (+13.9%) and Guarda (+13.9%).",
+              "why": "Prices still climbing at a new high — led by secondary cities — shows the growth spreading well beyond Lisbon and Porto.",
+              "source": "idealista · 2 Dec"
+            },
+            {
+              "headline": "Real estate leads Portuguese M&A even as total deals cool",
+              "url": "https://eco.sapo.pt/2026/12/11/fusoes-e-aquisicoes-em-portugal-movimentaram-12-mil-milhoes-ate-novembro/",
+              "summary": "M&A reached €12bn through November (down 26%, per TTR Data), yet real estate was the busiest sector with 79 transactions. Commercial property drew close to €2bn in the first nine months, and CBRE expects the full year to clear €3bn.",
+              "why": "In a cooler deal year, property is where capital concentrates — and 2026 commercial volumes are tracking toward a record, keeping competition for assets fierce.",
+              "source": "ECO / Savills · 11 Dec"
+            }
+          ]
+        }
+      ],
+      "readForFund": [
+        {
+          "lead": "Follow the land.",
+          "text": "The freshest deals — CGD's Montijo parcels, Albufeira's serviced lots — are land plays on the periphery, squarely in Verde's lane."
+        },
+        {
+          "lead": "The south bank is the value trade.",
+          "text": "Montijo, Barreiro and Moita are being named as priority growth as Lisbon prices mid-market product out."
+        },
+        {
+          "lead": "Foreign money is still arriving.",
+          "text": "Dubai's Lamar and a 72% international share of commercial investment mean more bidders, not fewer."
+        },
+        {
+          "lead": "Watch the AL deadline.",
+          "text": "Short-let rules across big councils reset by 31 December — model conversions on the new regime, not the old."
+        }
+      ]
+    },
     {
       "date": "2026-12-11",
       "label": "11 Dec",
@@ -1015,76 +1130,6 @@
         {
           "lead": "Foreign capital is the market.",
           "text": "~68% of commercial volume is cross-border — Portugal's pricing, and its exits, are set abroad."
-        }
-      ]
-    },
-    {
-      "date": "2026-12-02",
-      "label": "2 Dec",
-      "title": "Room00 takes 175 Ribeira keys as Carris exits Portugal in €10M deal",
-      "summary": "Spanish group Room00 has taken over two Carris Hoteles properties on Porto's Ribeira — the 159-room Hotel Carris Porto Ribeira and the 16-unit Arc Carris Apartments — in a roughly €10 million operating deal. The agreement, signed 28 October through a joint venture with Dorsa, hands Room00 175 keys and 403 beds steps from the Praça da Ribeira and the Luís I bridge. Carris Hoteles exits its last Portuguese asset, while Room00 expects revenue and EBITDA to climb about 50% after repositioning under its \"by Room00\" brand. The group now runs six establishments in Porto and eight across Portugal, with more Ribeira openings on its roadmap. Beneath the deal, the capital backdrop stayed firm: foreign direct investment hit €5.4 billion through September, roughly €1 billion of it into real estate, even as Lisbon asking prices set another record. Net: operators — not just owners — are consolidating Portuguese hospitality, and the smart money is still buying the management layer.",
-      "hook": "Carris exits Portugal; Room00 takes 175 Ribeira keys and bets on a 50% uplift.",
-      "sections": [
-        {
-          "label": "🤝 Deals & transactions",
-          "items": [
-            {
-              "headline": "Room00 takes over two Carris hotels on Porto's Ribeira for €10M",
-              "url": "https://www.hosteltur.com/180340_room00-amplia-su-cartera-en-portugal-con-una-operacion-de-10-millones-de-euros.html",
-              "summary": "Room00 Group assumes operation of the 159-room Hotel Carris Porto Ribeira and the 16-unit Arc Carris Apartments — 175 keys, 403 beds — under a €10M contract via a JV with Dorsa, with GRC Investment Managers advising. Carris Hoteles exits its last Portuguese property; Room00 targets a ~50% revenue and EBITDA uplift and runs eight sites in Portugal.",
-              "why": "Hospitality is institutionalising through operators, not just bricks — own or partner the management layer to capture the repositioning upside.",
-              "source": "Hosteltur / Iberian Property · 1 Dec"
-            }
-          ]
-        },
-        {
-          "label": "📈 Market & macro",
-          "items": [
-            {
-              "headline": "Foreign investment climbs to €5.4bn — and €1bn lands in real estate",
-              "url": "https://www.noticiasaominuto.com/economia/3092422/investimento-direto-estrangeiro-em-portugal-cresce-17-no-3-trimestre",
-              "summary": "Foreign direct investment into Portugal reached €5.4bn in the first nine months of 2026, up from €4.6bn a year earlier (about +17%), per Banco de Portugal data reported by Lusa. Roughly €1 billion of that flowed into real estate.",
-              "why": "Cross-border capital remains the price-setter — underwrite to international buyers' cost of capital, not domestic yields.",
-              "source": "Notícias ao Minuto / Lusa · 30 Nov"
-            },
-            {
-              "headline": "Asking prices jump 6.8% in November to a new all-time high",
-              "url": "https://www.idealista.pt/news/imobiliario/habitacao/2026/12/02/79282-comprar-casa-preco-cresce-6-8-em-novembro-e-atinge-novo-maximo",
-              "summary": "Prices on homes listed for sale rose 6.8% year-on-year in November, idealista's latest index shows, setting a fresh record for the series. The residential market is holding its upward trend into year-end despite affordability strain.",
-              "why": "Another record print says demand still clears above asking — model residential flat-to-firm, not a correction.",
-              "source": "idealista · 2 Dec"
-            }
-          ]
-        },
-        {
-          "label": "⚖ Rules & regulation",
-          "items": [
-            {
-              "headline": "Lisbon's 2027 budget tilts €167M toward housing and urbanism",
-              "url": "https://www.idealista.pt/news/imobiliario/habitacao/2026/12/01/79287-lisboa-orcamento-municipal-de-2027-abre-espaco-para-mais-habitacao",
-              "summary": "Lisbon's €1,463M municipal budget for 2027 earmarks around €167M for housing and urban planning, a reinforcement the city frames as freeing up space for more homes, supported rents and lower local taxes.",
-              "why": "Municipal money entering the supply gap is where public-private entry points open — track land releases and rent-supported schemes.",
-              "source": "idealista · 1 Dec"
-            }
-          ]
-        }
-      ],
-      "readForFund": [
-        {
-          "lead": "Back the operator, not just the asset.",
-          "text": "Room00's management takeover shows hospitality is consolidating through platforms — own or partner the operating layer to capture the repositioning uplift."
-        },
-        {
-          "lead": "Foreign capital is still the market.",
-          "text": "€5.4bn of FDI with €1bn into real estate means pricing power stays with international buyers — underwrite to their cost of capital."
-        },
-        {
-          "lead": "Residential hasn't broken.",
-          "text": "Another record asking-price print says demand still clears above list — model flat-to-firm, keep income at the centre of the case."
-        },
-        {
-          "lead": "Local policy is a supply lever.",
-          "text": "Lisbon's €167M housing tilt signals municipal money entering the gap — watch for PPP and land-release entry points."
         }
       ]
     }
