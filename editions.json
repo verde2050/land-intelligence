@@ -1,6 +1,114 @@
 {
-  "updated": "2026-12-14",
+  "updated": "2026-12-15",
   "editions": [
+    {
+      "date": "2026-12-15",
+      "label": "15 Dec",
+      "title": "Lisbon clears derelict Almirante Reis block: 44 homes, 171 student beds, hotel dropped",
+      "summary": "Lisbon's council approved the redevelopment of a long-derelict 6,700 m² block on Avenida Almirante Reis. The scheme brings 44 apartments, a 171-unit student residence and shops — and drops the hotel from the 2021 plan. Just 12 homes (about 5%) are “affordable” and handed to the city; the left opposition's push for 25% was voted down. The fight over that ratio, and a reported €1.4M waiver of green-space and daycare duties, shows how contested density-for-concessions deals have become in the capital. It lands in a market still running hot: asking prices hit a record €3,273/m² in November, up 6.8% on the year. Net: approvals are moving again on hard urban sites, but the affordability math is where the politics now bites.",
+      "hook": "A long-derelict Almirante Reis block gets the green light — hotel out, students in.",
+      "sections": [
+        {
+          "label": "🤝 Deals & transactions",
+          "items": [
+            {
+              "headline": "Seixal buys a 20,000 m² publisher building at auction for a tech hub",
+              "url": "https://www.idealista.pt/news/imobiliario/habitacao/2026/12/03/79385-seixal-compra-antigo-edificio-para-criar-polo-tecnologico-em-corroios",
+              "summary": "Seixal council paid about €3.445M at public auction for the former Plátano Editora site in Corroios — 20,143 m² of land, 4,023 m² built — to house a tech-company hub, a business incubator and its youth science centre.",
+              "why": "Municipalities bidding at auction for value-add industrial stock are a quiet competitor — and a signal of where public demand is steering regeneration south of the Tagus.",
+              "source": "idealista · 13 Dec"
+            },
+            {
+              "headline": "Real estate is Portugal's most active M&A sector, even as deal value cools",
+              "url": "https://eco.sapo.pt/2026/12/11/fusoes-e-aquisicoes-em-portugal-movimentaram-12-mil-milhoes-ate-novembro/",
+              "summary": "Portuguese M&A reached roughly €12bn across 491 deals to end-November, down 26% in value and 19% in volume year-on-year (TTR Data). Real estate led all sectors with 79 transactions; asset acquisitions rose 16% to €4.5bn.",
+              "why": "Fewer, smaller tickets but sustained real-estate deal count points to a market trading on operational assets and land, not trophy mega-deals — the lane Verde underwrites in.",
+              "source": "ECO · 11 Dec"
+            }
+          ]
+        },
+        {
+          "label": "🏗 Developments & projects",
+          "items": [
+            {
+              "headline": "Lisbon approves the long-stalled Portugália block on Almirante Reis",
+              "url": "https://www.idealista.pt/news/imobiliario/habitacao/2026/12/14/79538-cml-aprova-projeto-para-quarteirao-da-portugalia-com-12-casas-acessiveis",
+              "summary": "The approved plan for the 6,700 m² derelict block mixes 44 apartments, a 171-unit student residence, a commerce-and-services building and 12 affordable homes (~5%) ceded to the city. The 2021 hotel is gone; left-bench amendments for 25% affordable were rejected.",
+              "why": "The template for unlocking brownfield blocks in central Lisbon is now student housing plus a thin affordable set-aside — and the concession math is being fought line by line.",
+              "source": "idealista · 14 Dec"
+            },
+            {
+              "headline": "Vizta launches ARY at Areeiro — 84 homes, €40M, delivery in 2029",
+              "url": "https://www.idealista.pt/news/imobiliario/construcao/2026/12/01/79174-areeiro-tem-um-novo-empreendimento-para-viver-lisboa-com-mais-conforto",
+              "summary": "Developer Vizta (architects AQA) is building 84 T0–T4 apartments of 41–128 m² at Areeiro, targeting an A/A+ energy rating with solar PV and EV pre-install. Prices run €415,000–€927,000; first-half 2029 handover.",
+              "why": "A €40M mid-market scheme asking up to €7,250/m² shows developers still underwrite Lisbon absorption three years out — a read on forward pricing confidence.",
+              "source": "idealista · 1 Dec"
+            }
+          ]
+        },
+        {
+          "label": "📐 Architecture & design",
+          "items": [
+            {
+              "headline": "C&C Architects wins the national Espaço 2026 prize for a Viana housing block",
+              "url": "https://radiogeice.com/2026/12/atelier-de-viana-vence-premio-nacional-de-arquitetura-espaco-2026/",
+              "summary": "The Viana do Castelo studio took the Collective Housing category of the Prémios Nacionais de Arquitetura Espaço 2026 for RIVER 28, a residential building in the city's Parque da Cidade.",
+              "why": "Award-grade collective housing outside Lisbon/Porto strengthens the design case for secondary-city residential — where land basis is lower and yields are kinder.",
+              "source": "Rádio Geice · 13 Dec"
+            }
+          ]
+        },
+        {
+          "label": "⚖ Rules & regulation",
+          "items": [
+            {
+              "headline": "2027 Budget reshapes capital-gains relief and the Golden Visa",
+              "url": "https://www.theportugalnews.com/news/2026-11-25/portugal-2027-budget-and-the-impact-on-golden-visas-and-property-buyers/1121968",
+              "summary": "Parliament's approved 2027 budget exempts gains on home sales up to €300,000 (2027–2029) where the buyer makes it a permanent or affordable-rental home, with 25% taxed between €300k–€500k. The ARI science route drops to €250,000 and a new €250,000 social-infrastructure route opens; funds keep the €500,000 threshold and stay barred from real estate. Non-residents keep the 7.5% IMT rate.",
+              "why": "The gains exemption could pull vacant and second-home stock onto the market from January — a possible supply and acquisition window for value-add buyers.",
+              "source": "The Portugal News · 25 Nov"
+            }
+          ]
+        },
+        {
+          "label": "📈 Market & macro",
+          "items": [
+            {
+              "headline": "Asking prices hit a record €3,273/m², up 6.8% on the year",
+              "url": "https://news.cision.com/pt/idealista/r/comprar-casa--preco-cresce-6-8--em-novembro-e-atinge-novo-maximo,c639318020450000000",
+              "summary": "idealista's November index put the national median at a new high of €3,273/m² (+2% in the quarter). Lisbon stayed dearest at €6,235/m² but with the softest annual rise (+2.4%); Porto reached €4,349/m² (+5.3%).",
+              "why": "Lisbon's cooling while Porto and the periphery run hotter — confirming the corridor-and-secondary-city thesis for where the next gains sit.",
+              "source": "idealista · 2 Dec"
+            },
+            {
+              "headline": "INE: prices nearly triple between dense and sparse areas",
+              "url": "https://www.idealista.pt/news/imobiliario/habitacao/2026/12/04/79403-precos-das-casas-quase-triplicam-entre-zonas-muito-e-pouco-povoadas",
+              "summary": "INE data for 2021–2025 shows median sale prices of €2,797/m² in densely populated areas versus €978/m² in sparse ones — a 2.86× gap. The national median rose 60% to €2,076/m²; Setúbal (+78%) and Sintra (+77%) led, and non-residents paid ~35% more than residents.",
+              "why": "The sharpest five-year gains ran through the Lisbon fringe — Setúbal, Sintra — validating value-add in the corridor over the prime core.",
+              "source": "idealista / INE · 4 Dec"
+            }
+          ]
+        }
+      ],
+      "readForFund": [
+        {
+          "lead": "Underwriting beats discovery.",
+          "text": "Hard, long-stalled urban blocks are clearing — value now sits in who can navigate the planning fight, not who spots the site."
+        },
+        {
+          "lead": "Price the concession in.",
+          "text": "A ~5% affordable set-aside plus waived green-space and daycare duties is the new cost of density in Lisbon — model it before you bid."
+        },
+        {
+          "lead": "The corridor still leads.",
+          "text": "Record headline prices mask the real story: Setúbal and Sintra posted the biggest five-year gains, not prime Lisbon."
+        },
+        {
+          "lead": "Watch the January switch.",
+          "text": "The 2027 capital-gains relief on sub-€300k sales could loosen second-home supply — and change who your end-buyer is."
+        }
+      ]
+    },
     {
       "date": "2026-12-14",
       "label": "14 Dec",
@@ -994,114 +1102,6 @@
         {
           "lead": "Foreign capital is abundant but selective.",
           "text": "At 72% of investment and rising, international money keeps flowing in — concentrating in prime living, resorts and sheds, not everything."
-        }
-      ]
-    },
-    {
-      "date": "2026-12-05",
-      "label": "5 Dec",
-      "title": "Portugal CRE investment set to top €3bn as hotels surge — while Lisbon prices stall",
-      "summary": "Commercial real-estate investment is on course to clear €3bn in 2026 (CBRE), with hotels the runaway leader at €588M and +51%. The marquee deals keep landing: Park Hyatt is converting two 18th-century Lisbon palaces into a 121-room hotel, and Amancio Ortega just paid a record ~€100M for the Rossio Zara building. Even Lego's €1bn Estarreja plant underscores foreign capital's appetite for Portuguese ground. Yet the Lisbon housing engine is stalling: prices rose just 6.2% year-on-year (down from 18.2%), sales fell 12.9% and new licensing collapsed 44%. The money is rotating out of frothy residential and into income-producing hospitality, retail and logistics. Net: follow the allocations — they are moving decisively toward yield.",
-      "hook": "Capital is pouring into Portuguese bricks — just not into Lisbon flats.",
-      "sections": [
-        {
-          "label": "🤝 Deals & transactions",
-          "items": [
-            {
-              "headline": "Ortega's Pontegadea buys the Rossio Zara building for ~€100M",
-              "url": "https://brainsre.news/amancio-ortega-100-7-millones-mayor-zara-portugal/",
-              "summary": "Pontegadea, the family office of Zara founder Amancio Ortega, acquired the building housing Portugal's largest Zara on Lisbon's Rossio for about €100.7M — the biggest high-street retail transaction ever recorded in the country.",
-              "why": "Trophy high-street assets with blue-chip tenants are now trading at scale in Lisbon — a clear signal of institutional conviction in prime retail yields.",
-              "source": "brainsre · 25 Nov"
-            },
-            {
-              "headline": "Room00 takes over two Porto Ribeira properties from Carris for ~€10M",
-              "url": "https://www.democrata.es/en/economy/room00-group-takes-over-the-management-of-two-accommodations-in-oporto-for-close-to-10-million/",
-              "summary": "Hospitality group Room00 is taking over the management of two emblematic short-stay buildings in Porto's Ribeira from transport operator Carris, in a deal valued close to €10M.",
-              "why": "Operators are consolidating prime tourist-district stock in Porto — another sign that hospitality, not resi, is where yield-hungry capital is concentrating.",
-              "source": "democrata · 1 Dec"
-            }
-          ]
-        },
-        {
-          "label": "🏗 Developments & projects",
-          "items": [
-            {
-              "headline": "Park Hyatt to turn two 18th-century Lisbon palaces into a 121-room hotel",
-              "url": "https://www.hotel-online.com/news/park-hyatt-lisbon-to-debut-in-restored-18th-century-palaces-in-2030/",
-              "summary": "Geneva's Arab Bank (Switzerland) is sponsoring the conversion of the Palácio Calhariz-Palmela and Palácio Sobral, between Chiado and Bairro Alto, into Park Hyatt Lisbon plus 51 branded residences — the brand's second Portuguese project after Comporta, targeting 2030.",
-              "why": "Branded luxury hospitality and residences are anchoring Lisbon's prime-conversion pipeline, validating heritage-asset plays at the very top of the market.",
-              "source": "Hotel-Online · 30 Nov"
-            },
-            {
-              "headline": "Lego to build a €1bn automated factory in Estarreja",
-              "url": "https://euronews.com/2026/11/23/lego-to-build-1bn-factory-in-portugal-creating-more-than-1000-jobs",
-              "summary": "Lego will invest around €1bn in a 115,000 sqm, fully renewable-powered plant in Estarreja — its eighth factory worldwide — with construction slated for early 2027 and 1,000+ jobs.",
-              "why": "A billion-euro industrial anchor reshapes the central-region logistics and housing-demand map — exactly the kind of catalyst that lifts land and build-to-rent fundamentals around it.",
-              "source": "Euronews · 23 Nov"
-            }
-          ]
-        },
-        {
-          "label": "📐 Architecture & design",
-          "items": [
-            {
-              "headline": "Four Portuguese projects make the Dezeen Awards 2026 shortlist",
-              "url": "https://espacodearquitetura.com/noticias/quatro-projectos-portugueses-na-shortlist-dos-dezeen-awards-2026/",
-              "summary": "Extrastudio's Casa Plaj (Lourinhã), REDO's Mercado do Bairro Padre Cruz (Lisbon), OODA's Canning Factory conversion (Matosinhos) and Didier Faustino's Casa Sem Pele (Ribatejo) all reached the global architecture shortlist.",
-              "why": "Portugal's design reputation keeps compounding — a soft but real driver of the premium that well-designed Portuguese assets command with international buyers.",
-              "source": "Espaço de Arquitetura · Nov"
-            }
-          ]
-        },
-        {
-          "label": "⚖ Rules & regulation",
-          "items": [
-            {
-              "headline": "New Rental Investment Contracts (CIA) get a rulebook",
-              "url": "https://www.urbls.com/2026/11/16/investimento-arrendamento-cia-portugal/",
-              "summary": "Portaria 447-A/2026 regulates the Contratos de Investimento para Arrendamento: contracts of up to 25 years between investors and the State (via IHRU) carrying IMT, Stamp Duty and AIMI exemptions, IMI relief and reduced construction VAT for long-term residential rental projects that respect rent limits.",
-              "why": "Portugal is finally handing institutional landlords a defined, incentivised framework for build-to-rent — the clearest policy signal yet that the State wants private capital in regulated rental.",
-              "source": "urbls · 16 Nov"
-            }
-          ]
-        },
-        {
-          "label": "📈 Market & macro",
-          "items": [
-            {
-              "headline": "CRE investment set to top €3bn in 2026 as hotels surge",
-              "url": "https://www.theportugalnews.com/news/2026-11-12/portugal-commercial-property-investment-reaches-19-billion/1115343",
-              "summary": "Commercial property investment hit €1.9bn in the first nine months (Savills, +3% YoY), led by hotels at €588M (+51%) and logistics up 68%, while offices (-17%) and living (-58%) fell; CBRE expects the full year to clear €3bn.",
-              "why": "The capital rotation is unmistakable — hospitality and logistics are absorbing the allocations that once went to offices and student housing.",
-              "source": "The Portugal News · 12 Nov"
-            },
-            {
-              "headline": "Lisbon house-price growth stalls to 6.2%, down from 18.2%",
-              "url": "https://vidaimobiliaria.com/noticias/habitacao/subida-dos-pre%C3%A7os-das-casas-em-lisboa-abranda-para-62/",
-              "summary": "Confidencial Imobiliário data show Lisbon residential prices up just 6.2% year-on-year in Q3 2026 and only 0.1% quarter-on-quarter — the slowest in about five and a half years — as Jan–Sep sales fell 12.9% and new projects entering licensing dropped 44%.",
-              "why": "The capital's resi engine is visibly cooling, widening the gap between headline prices and thinning volumes — a buyer's-leverage window for patient capital.",
-              "source": "Vida Imobiliária · 18 Nov"
-            }
-          ]
-        }
-      ],
-      "readForFund": [
-        {
-          "lead": "Rotation, not retreat.",
-          "text": "Capital isn't leaving Portugal — it's moving from resi and offices into hotels, logistics and prime retail. Position where the allocations are actually flowing."
-        },
-        {
-          "lead": "BTR just got a rulebook.",
-          "text": "The CIA regime gives institutional rental projects defined tax treatment and 25-year horizons — the policy green light for structured build-to-rent."
-        },
-        {
-          "lead": "A Lisbon buyer's market is forming.",
-          "text": "Stalling prices and collapsing licensing mean less competition and better entry pricing for developers willing to underwrite through the slowdown."
-        },
-        {
-          "lead": "Anchors make land.",
-          "text": "A €1bn Lego plant does more for surrounding land and rental demand than any price index — follow the catalysts, not the averages."
         }
       ]
     }
